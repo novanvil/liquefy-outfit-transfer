@@ -1,0 +1,47 @@
+{
+ "_用途": "tailor 作业单：Hina 制服 Hi 全套（Armature.047 套）→ Aris 裸素体。路径经 LBT_DATA 解析；件名=hi1.blend 内全名",
+ "src_blend": "${LBT_DATA}/hi1.blend",
+ "dst_blend": "${LBT_DATA}/aris.blend",
+ "src_body": "00A_Body_Hina_Hi.003",
+ "dst_body": "006_Body_Aris_Mark2",
+ "src_body_keys": "author",
+ "_src_body_keys_register_说明": "配准（求对应场）用的源体键态：两边都取裸足解剖形，趾对趾才不塌缩；服装绑定仍用 src_body_keys（衣服是照它做的）。同一网格不同键态，顶点编号一致。",
+ "src_body_keys_register": {
+  "_base": "author",
+  "ON_靴(頂点)": 0.0
+ },
+ "_dst_body_keys_说明": "Aris 的 ON_靴(頂点) 把脚掰成她自己高跟鞋的踮脚形（趾尖低于地面 55mm），骨骼不跟；Hina 的鞋是平底，目标脚须为平足 → 关掉。适配后目标体键值也设成此状态写回。",
+ "dst_body_keys": {
+  "_base": "author",
+  "ON_靴(頂点)": 0.0
+ },
+ "profile": "manifests/tailor_profile.json",
+ "garments": [
+  "01B_Jacket.007",
+  "01D_Jacket_Metal.004",
+  "013_Button.006",
+  "00R_1.003",
+  "00T_2.003",
+  "00V_3.003",
+  "01S_Skirt_Hi.001",
+  "01N_Panty_Hi.001",
+  "00Z_Belt.004",
+  "011_Belt_Metal.003",
+  "01F_NeckBelt_Low.003",
+  "01H_NeckBelt_Metal_Low.003",
+  "014_Chain_1.003",
+  "00K_Glove_Hi.001",
+  "00M_Socks_Hina_Hi.001",
+  "01Q_Shose_Hina_Hi.001",
+  "022_Coat",
+  "027_Coat_Back",
+  "025_Coat_Armband",
+  "028_Coat_Button",
+  "02A_Coat_Sleeve",
+  "02C_Coat_Sub",
+  "003_Cat_Ear.008",
+  "005_Cat_Tail.009",
+  "008_Cat_Tail_Ribbon.009",
+  "017_Halo_Hina.006"
+ ]
+}
