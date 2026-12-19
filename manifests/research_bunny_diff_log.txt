@@ -1,0 +1,132 @@
+=== A) Aris 黑兔 素体 006_Body_Aris_Mark2 ===
+  v=36307  z=[-0.005, 1.321]  身高=1.3258 m
+  X总宽(含手臂)=0.9705  Y总深=0.2018
+  胸 0.72 (z=0.949): 周长=0.4201 命中=100% r均=0.0669 r最大=0.1252
+  腰 0.62 (z=0.817): 周长=0.5610 命中=100% r均=0.0893 r最大=0.1492
+  臀 0.55 (z=0.724): 周长=0.0922 命中=47% r均=0.0311 r最大=0.0430
+  大腿 0.42 (z=0.552): 周长=0.0839 命中=33% r均=0.0400 r最大=0.0508
+  颈 0.82 (z=1.082): 周长=0.0038 命中=62% r均=0.0010 r最大=0.0051
+=== A) Aris 黑兔 黑兔件 12 ===
+  01N_RevBunny_Glove.002           v=8630   tri=17188  bbox=[0.9731, 0.0836, 0.1029] z=[0.848, 0.951]
+       离体 d50=    1.2 d90=    1.5 dmin=   -1.3 dmax=    2.3 穿模=  1.4% 空鼓>20=  0.0%
+       棱中= 1.86mm 棱p95=  4.44mm  材质=['ReverseBunny_Glove', 'White_ReverseBunny_Glove']
+  01H_BunnySuit.002                v=8293   tri=16172  bbox=[0.2016, 0.163, 0.3661] z=[0.795, 1.161]
+       离体 d50=    2.8 d90=    4.6 dmin=    0.0 dmax=    8.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 2.79mm 棱p95=  9.43mm  材质=['Bunny_Suit', 'White_Bunnysuit']
+  01P_RevBunny_Under.002           v=7842   tri=15548  bbox=[0.2753, 0.2083, 0.9433] z=[-0.009, 0.935]
+       离体 d50=    1.4 d90=    3.4 dmin=   -0.7 dmax=    9.8 穿模=  1.6% 空鼓>20=  0.0%
+       棱中= 7.54mm 棱p95= 15.81mm  材质=['ReverseBunny_Under', 'White_ReverseBunny_Under']
+  01O_RevBunny_Top.002             v=4572   tri=8956   bbox=[0.7667, 0.1096, 0.308] z=[0.955, 1.264]
+       离体 d50=    1.2 d90=    2.2 dmin=   -1.4 dmax=    7.0 穿模=  2.8% 空鼓>20=  0.0%
+       棱中= 5.33mm 棱p95= 12.60mm  材质=['ReverseBunny_Top', 'White_ReverseBunny_Top']
+  01G_BunnyShose.002               v=3694   tri=7280   bbox=[0.2076, 0.1995, 0.1305] z=[-0.063, 0.067]
+       离体 d50=   29.9 d90=   59.3 dmin=   -2.3 dmax=   66.8 穿模=  0.2% 空鼓>20= 72.2%
+       棱中= 5.02mm 棱p95= 10.08mm  材质=['Bunny_Shose', 'Bunny_Shose_Mika']
+  01L_Bunny_Sleeve_Low.001         v=564    tri=1120   bbox=[0.8007, 0.0769, 0.062] z=[0.938, 1.0]
+       离体 d50=    6.9 d90=   28.5 dmin=    1.2 dmax=   31.2 穿模=  0.0% 空鼓>20= 14.5%
+       棱中= 7.94mm 棱p95= 20.67mm  材质=['Bunny_Sleeve_Black', 'Bunny_Sleeve_White']
+  01F_BunnyBand_Ear_Hi.001         v=562    tri=1088   bbox=[0.2719, 0.1509, 0.1602] z=[1.508, 1.668]
+       离体 d50= -275.5 d90= -203.7 dmin= -413.1 dmax=  411.6 穿模= 94.3% 空鼓>20=  5.7%
+       棱中= 9.32mm 棱p95= 25.37mm  材质=['Bunny_EarBand', 'White_EarBand']
+  015_Bunny_Collar_Low.001         v=272    tri=540    bbox=[0.1038, 0.0866, 0.0537] z=[1.23, 1.284]
+       离体 d50=    7.0 d90=   11.6 dmin=   -0.0 dmax=   15.6 穿模=  0.4% 空鼓>20=  0.0%
+       棱中=11.89mm 棱p95= 17.84mm  材质=['Bunny_Collar_Black', 'Bunny_Collar_White']
+  016_Bunny_NeckRibbon1_Low.001    v=252    tri=464    bbox=[0.0962, 0.0251, 0.0421] z=[1.223, 1.265]
+       离体 d50=   20.8 d90=   29.6 dmin=    9.4 dmax=   37.9 穿模=  0.0% 空鼓>20= 53.2%
+       棱中= 5.27mm 棱p95= 10.81mm  材质=['NeckRIbbon_BunnyToki', 'Black_NeckRibbon']
+  018_Bunny_NeckRibbon2_Hi.002     v=140    tri=256    bbox=[0.0649, 0.0334, 0.0408] z=[1.205, 1.246]
+       离体 d50=   18.3 d90=   23.2 dmin=   14.8 dmax=   27.4 穿模=  0.0% 空鼓>20= 27.1%
+       棱中= 6.61mm 棱p95=  8.02mm  材质=['Black_NeckRibbon', 'NeckRIbbon_BunnyToki']
+  01E_BunnyBand.002                v=138    tri=272    bbox=[0.1971, 0.0346, 0.1078] z=[1.419, 1.527]
+       离体 d50= -180.9 d90=  154.9 dmin= -216.3 dmax=  170.5 穿模= 55.1% 空鼓>20= 44.9%
+       棱中=10.39mm 棱p95= 24.64mm  材质=['Bunny_EarBand', 'White_EarBand']
+  01M_Bunny_Sleeve_Button_Low.001  v=52     tri=96     bbox=[0.761, 0.0142, 0.0148] z=[0.959, 0.973]
+       离体 d50=   14.0 d90=   18.8 dmin=    6.3 dmax=   20.5 穿模=  0.0% 空鼓>20=  3.8%
+       棱中= 5.12mm 棱p95=  5.91mm  材质=['Bunny_SleeveButton', 'Black_SleeveButton']
+=== B) Hina 黑兔 素体 00A_Body_Hina_Hi.006 ===
+  v=30281  z=[-0.004, 1.231]  身高=1.2355 m
+  X总宽(含手臂)=0.9139  Y总深=0.1859
+  胸 0.72 (z=0.885): 周长=0.0386 命中=51% r均=0.0120 r最大=0.0263
+  腰 0.62 (z=0.762): 周长=0.0273 命中=79% r均=0.0055 r最大=0.0185
+  臀 0.55 (z=0.675): 周长=0.0870 命中=47% r均=0.0293 r最大=0.0421
+  大腿 0.42 (z=0.515): 周长=0.0795 命中=28% r均=0.0455 r最大=0.0685
+  颈 0.82 (z=1.009): 周长=0.3616 命中=100% r均=0.0576 r最大=0.1225
+=== B) Hina 黑兔 黑兔件 26 ===
+  01F_RevBunny_Glove_Hi            v=8494   tri=16916  bbox=[0.9159, 0.0781, 0.0978] z=[0.782, 0.879]
+       离体 d50=    1.0 d90=    1.2 dmin=   -0.5 dmax=    1.4 穿模=  0.4% 空鼓>20=  0.0%
+       棱中= 1.79mm 棱p95=  4.13mm  材质=['ReverseBunny_Glove', 'White_ReverseBunny_Glove']
+  01G_RevBunny_Glove_Hi.001        v=8494   tri=16916  bbox=[0.9159, 0.0781, 0.0978] z=[0.782, 0.879]
+       离体 d50=    1.0 d90=    1.2 dmin=   -0.5 dmax=    1.4 穿模=  0.4% 空鼓>20=  0.0%
+       棱中= 1.79mm 棱p95=  4.13mm  材质=['ReverseBunny_Glove', 'White_ReverseBunny_Glove']
+  01N_RevBunny_Under_Hi            v=7194   tri=14264  bbox=[0.2643, 0.1965, 0.9113] z=[-0.008, 0.903]
+       离体 d50=    1.1 d90=    3.6 dmin=   -0.6 dmax=    9.7 穿模=  0.6% 空鼓>20=  0.0%
+       棱中= 7.33mm 棱p95= 18.79mm  材质=['ReverseBunny_Under', 'White_ReverseBunny_Under']
+  01O_RevBunny_Under_Hi.001        v=7194   tri=14264  bbox=[0.2643, 0.1965, 0.9113] z=[-0.008, 0.903]
+       离体 d50=    1.1 d90=    3.6 dmin=   -0.6 dmax=    9.7 穿模=  0.6% 空鼓>20=  0.0%
+       棱中= 7.33mm 棱p95= 18.79mm  材质=['ReverseBunny_Under', 'White_ReverseBunny_Under']
+  01J_RevBunny_Top_Hi              v=4064   tri=7948   bbox=[0.7192, 0.1158, 0.2917] z=[0.882, 1.174]
+       离体 d50=    0.9 d90=    1.3 dmin=   -0.5 dmax=    2.0 穿模=  3.5% 空鼓>20=  0.0%
+       棱中= 5.47mm 棱p95= 12.28mm  材质=['ReverseBunny_Top', 'White_ReverseBunny_Top']
+  01K_RevBunny_Top_Hi.001          v=4064   tri=7948   bbox=[0.7192, 0.1158, 0.2917] z=[0.882, 1.174]
+       离体 d50=    0.9 d90=    1.3 dmin=   -0.5 dmax=    2.0 穿模=  3.5% 空鼓>20=  0.0%
+       棱中= 5.47mm 棱p95= 12.28mm  材质=['ReverseBunny_Top', 'White_ReverseBunny_Top']
+  01H_RevBunny_Glove_Low.001       v=2108   tri=4178   bbox=[0.9166, 0.0787, 0.0984] z=[0.781, 0.88]
+       离体 d50=    1.2 d90=    1.5 dmin=   -0.2 dmax=    2.0 穿模=  0.5% 空鼓>20=  0.0%
+       棱中= 3.68mm 棱p95=  8.73mm  材质=['ReverseBunny_Glove', 'White_ReverseBunny_Glove']
+  01I_RevBunny_Glove_Low.002       v=2108   tri=4178   bbox=[0.9166, 0.0787, 0.0984] z=[0.781, 0.88]
+       离体 d50=    1.2 d90=    1.5 dmin=   -0.2 dmax=    2.0 穿模=  0.5% 空鼓>20=  0.0%
+       棱中= 3.68mm 棱p95=  8.73mm  材质=['ReverseBunny_Glove', 'White_ReverseBunny_Glove']
+  01P_RevBunny_Under_Low.002       v=1804   tri=3544   bbox=[0.2684, 0.2006, 0.9134] z=[-0.009, 0.905]
+       离体 d50=    1.9 d90=    4.3 dmin=   -0.5 dmax=   12.2 穿模=  0.6% 空鼓>20=  0.0%
+       棱中=15.13mm 棱p95= 38.80mm  材质=['ReverseBunny_Under', 'White_ReverseBunny_Under']
+  01Q_RevBunny_Under_Low.003       v=1804   tri=3544   bbox=[0.2684, 0.2006, 0.9134] z=[-0.009, 0.905]
+       离体 d50=    1.9 d90=    4.3 dmin=   -0.5 dmax=   12.2 穿模=  0.6% 空鼓>20=  0.0%
+       棱中=15.13mm 棱p95= 38.80mm  材质=['ReverseBunny_Under', 'White_ReverseBunny_Under']
+  01L_RevBunny_Top_Low.002         v=1035   tri=1982   bbox=[0.7197, 0.1167, 0.2922] z=[0.882, 1.175]
+       离体 d50=    1.3 d90=    2.0 dmin=   -2.2 dmax=    3.7 穿模=  3.5% 空鼓>20=  0.0%
+       棱中=11.07mm 棱p95= 24.62mm  材质=['ReverseBunny_Top', 'White_ReverseBunny_Top']
+  01M_RevBunny_Top_Low.003         v=1035   tri=1982   bbox=[0.7197, 0.1167, 0.2922] z=[0.882, 1.175]
+       离体 d50=    1.3 d90=    2.0 dmin=   -2.2 dmax=    3.7 穿模=  3.5% 空鼓>20=  0.0%
+       棱中=11.07mm 棱p95= 24.62mm  材质=['ReverseBunny_Top', 'White_ReverseBunny_Top']
+  01B_Bunny_Sleeve_Low.002         v=564    tri=1120   bbox=[0.7495, 0.0723, 0.0588] z=[0.867, 0.925]
+       离体 d50=    5.8 d90=   26.1 dmin=    1.0 dmax=   28.9 穿模=  0.0% 空鼓>20= 10.6%
+       棱中= 7.54mm 棱p95= 19.41mm  材质=['Bunny_Sleeve_Black', 'Bunny_Sleeve_White']
+  01C_Bunny_Sleeve_Low.003         v=564    tri=1120   bbox=[0.7495, 0.0723, 0.0588] z=[0.867, 0.925]
+       离体 d50=    5.8 d90=   26.1 dmin=    1.0 dmax=   28.9 穿模=  0.0% 空鼓>20= 10.6%
+       棱中= 7.54mm 棱p95= 19.41mm  材质=['Bunny_Sleeve_Black', 'Bunny_Sleeve_White']
+  00P_Bunny_Collar_Low.002         v=272    tri=540    bbox=[0.098, 0.0796, 0.0493] z=[1.143, 1.192]
+       离体 d50=    4.4 d90=    9.0 dmin=   -2.4 dmax=   12.4 穿模=  3.7% 空鼓>20=  0.0%
+       棱中=11.14mm 棱p95= 16.97mm  材质=['Bunny_Collar_Black', 'Bunny_Collar_White']
+  00Q_Bunny_Collar_Low.003         v=272    tri=540    bbox=[0.098, 0.0796, 0.0493] z=[1.143, 1.192]
+       离体 d50=    4.4 d90=    9.0 dmin=   -2.4 dmax=   12.4 穿模=  3.7% 空鼓>20=  0.0%
+       棱中=11.14mm 棱p95= 16.97mm  材质=['Bunny_Collar_Black', 'Bunny_Collar_White']
+  00R_Bunny_NeckRibbon1_Low.002    v=252    tri=464    bbox=[0.09, 0.0232, 0.0372] z=[1.135, 1.172]
+       离体 d50=   10.2 d90=   20.4 dmin=   -0.4 dmax=   26.8 穿模=  0.8% 空鼓>20= 10.3%
+       棱中= 4.88mm 棱p95=  9.93mm  材质=['Black_NeckRibbon', 'NeckRIbbon_BunnyToki']
+  00S_Bunny_NeckRibbon1_Low.003    v=252    tri=464    bbox=[0.09, 0.0232, 0.0372] z=[1.135, 1.172]
+       离体 d50=   10.2 d90=   20.4 dmin=   -0.4 dmax=   26.8 穿模=  0.8% 空鼓>20= 10.3%
+       棱中= 4.88mm 棱p95=  9.93mm  材质=['Black_NeckRibbon', 'NeckRIbbon_BunnyToki']
+  00T_Bunny_NeckRibbon1_Low.002    v=252    tri=464    bbox=[0.09, 0.0248, 0.0356] z=[1.137, 1.172]
+       离体 d50=   10.8 d90=   19.8 dmin=    1.0 dmax=   27.0 穿模=  0.0% 空鼓>20=  9.5%
+       棱中= 4.88mm 棱p95=  9.93mm  材质=['NeckRIbbon_BunnyToki', 'Black_NeckRibbon']
+  00U_Bunny_NeckRibbon1_Low.004    v=252    tri=464    bbox=[0.09, 0.0248, 0.0356] z=[1.137, 1.172]
+       离体 d50=   10.8 d90=   19.8 dmin=    1.0 dmax=   27.0 穿模=  0.0% 空鼓>20=  9.5%
+       棱中= 4.88mm 棱p95=  9.93mm  材质=['NeckRIbbon_BunnyToki', 'Black_NeckRibbon']
+  00V_Bunny_NeckRibbon2_Hi.002     v=140    tri=256    bbox=[0.0607, 0.0307, 0.0359] z=[1.119, 1.155]
+       离体 d50=    5.7 d90=   10.1 dmin=    1.2 dmax=   13.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 6.02mm 棱p95=  7.23mm  材质=['Black_NeckRibbon', 'NeckRIbbon_BunnyToki']
+  00W_Bunny_NeckRibbon2_Hi.003     v=140    tri=256    bbox=[0.0607, 0.0307, 0.0359] z=[1.119, 1.155]
+       离体 d50=    5.7 d90=   10.1 dmin=    1.2 dmax=   13.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 6.02mm 棱p95=  7.23mm  材质=['Black_NeckRibbon', 'NeckRIbbon_BunnyToki']
+  00X_Bunny_NeckRibbon2_Hi.002     v=140    tri=256    bbox=[0.0607, 0.0333, 0.0335] z=[1.122, 1.156]
+       离体 d50=    7.0 d90=   13.3 dmin=    2.8 dmax=   16.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 6.02mm 棱p95=  7.23mm  材质=['NeckRIbbon_BunnyToki', 'Black_NeckRibbon']
+  00Y_Bunny_NeckRibbon2_Hi.004     v=140    tri=256    bbox=[0.0607, 0.0333, 0.0335] z=[1.122, 1.156]
+       离体 d50=    7.0 d90=   13.3 dmin=    2.8 dmax=   16.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 6.02mm 棱p95=  7.23mm  材质=['NeckRIbbon_BunnyToki', 'Black_NeckRibbon']
+  01D_Bunny_Sleeve_Button_Low.002  v=52     tri=96     bbox=[0.7121, 0.0133, 0.0139] z=[0.886, 0.9]
+       离体 d50=   12.7 d90=   17.2 dmin=    5.5 dmax=   18.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 4.79mm 棱p95=  5.53mm  材质=['Bunny_SleeveButton', 'Black_SleeveButton']
+  01E_Bunny_Sleeve_Button_Low.003  v=52     tri=96     bbox=[0.7121, 0.0133, 0.0139] z=[0.886, 0.9]
+       离体 d50=   12.7 d90=   17.2 dmin=    5.5 dmax=   18.8 穿模=  0.0% 空鼓>20=  0.0%
+       棱中= 4.79mm 棱p95=  5.53mm  材质=['Bunny_SleeveButton', 'Black_SleeveButton']

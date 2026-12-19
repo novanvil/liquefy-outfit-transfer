@@ -1,0 +1,2406 @@
+{
+ "aris": {
+  "body": "006_Body_Aris_Mark2",
+  "body_v": 36307,
+  "body_z": [
+   -0.005,
+   1.321
+  ],
+  "body_h": 1.3258,
+  "body_sect": {
+   "胸 0.72": {
+    "ray_circum": 0.4201,
+    "hit": 100.0,
+    "r_mean": 0.0669,
+    "r_max": 0.1252,
+    "z": 0.949
+   },
+   "腰 0.62": {
+    "ray_circum": 0.561,
+    "hit": 100.0,
+    "r_mean": 0.0893,
+    "r_max": 0.1492,
+    "z": 0.817
+   },
+   "臀 0.55": {
+    "ray_circum": 0.0922,
+    "hit": 47.0,
+    "r_mean": 0.0311,
+    "r_max": 0.043,
+    "z": 0.724
+   },
+   "大腿 0.42": {
+    "ray_circum": 0.0839,
+    "hit": 33.0,
+    "r_mean": 0.04,
+    "r_max": 0.0508,
+    "z": 0.552
+   },
+   "颈 0.82": {
+    "ray_circum": 0.0038,
+    "hit": 62.0,
+    "r_mean": 0.001,
+    "r_max": 0.0051,
+    "z": 1.082
+   }
+  },
+  "parts": {
+   "01N_RevBunny_Glove.002": {
+    "name": "01N_RevBunny_Glove.002",
+    "colls": [
+     "ReverseBunny.001"
+    ],
+    "v": 8630,
+    "tris": 17188,
+    "bbox": [
+     0.9731,
+     0.0836,
+     0.1029
+    ],
+    "z": [
+     0.848,
+     0.951
+    ],
+    "edge_med_mm": 1.86,
+    "edge_p95_mm": 4.44,
+    "mats": [
+     {
+      "name": "ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.2,
+     "d90": 1.5,
+     "dmin": -1.3,
+     "dmax": 2.3,
+     "clip": 1.4,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.5968,
+     "hit_rate": 100.0,
+     "r_mean": 0.095,
+     "r_max": 0.1222
+    }
+   },
+   "01H_BunnySuit.002": {
+    "name": "01H_BunnySuit.002",
+    "colls": [
+     "Bunny_Hi"
+    ],
+    "v": 8293,
+    "tris": 16172,
+    "bbox": [
+     0.2016,
+     0.163,
+     0.3661
+    ],
+    "z": [
+     0.795,
+     1.161
+    ],
+    "edge_med_mm": 2.79,
+    "edge_p95_mm": 9.43,
+    "mats": [
+     {
+      "name": "Bunny_Suit",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap31.bmp",
+       "matcap_cloth4.bmp.002"
+      ]
+     },
+     {
+      "name": "White_Bunnysuit",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap25.bmp.004"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 2.8,
+     "d90": 4.6,
+     "dmin": 0.0,
+     "dmax": 8.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4423,
+     "hit_rate": 100.0,
+     "r_mean": 0.0704,
+     "r_max": 0.0902
+    }
+   },
+   "01P_RevBunny_Under.002": {
+    "name": "01P_RevBunny_Under.002",
+    "colls": [
+     "ReverseBunny.001"
+    ],
+    "v": 7842,
+    "tris": 15548,
+    "bbox": [
+     0.2753,
+     0.2083,
+     0.9433
+    ],
+    "z": [
+     -0.009,
+     0.935
+    ],
+    "edge_med_mm": 7.54,
+    "edge_p95_mm": 15.81,
+    "mats": [
+     {
+      "name": "ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.4,
+     "d90": 3.4,
+     "dmin": -0.7,
+     "dmax": 9.8,
+     "clip": 1.6,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0808,
+     "hit_rate": 42.0,
+     "r_mean": 0.0309,
+     "r_max": 0.0459
+    }
+   },
+   "01O_RevBunny_Top.002": {
+    "name": "01O_RevBunny_Top.002",
+    "colls": [
+     "ReverseBunny.001"
+    ],
+    "v": 4572,
+    "tris": 8956,
+    "bbox": [
+     0.7667,
+     0.1096,
+     0.308
+    ],
+    "z": [
+     0.955,
+     1.264
+    ],
+    "edge_med_mm": 5.33,
+    "edge_p95_mm": 12.6,
+    "mats": [
+     {
+      "name": "ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.2,
+     "d90": 2.2,
+     "dmin": -1.4,
+     "dmax": 7.0,
+     "clip": 2.8,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4634,
+     "hit_rate": 100.0,
+     "r_mean": 0.0737,
+     "r_max": 0.1093
+    }
+   },
+   "01G_BunnyShose.002": {
+    "name": "01G_BunnyShose.002",
+    "colls": [
+     "Bunny_Hi"
+    ],
+    "v": 3694,
+    "tris": 7280,
+    "bbox": [
+     0.2076,
+     0.1995,
+     0.1305
+    ],
+    "z": [
+     -0.063,
+     0.067
+    ],
+    "edge_med_mm": 5.02,
+    "edge_p95_mm": 10.08,
+    "mats": [
+     {
+      "name": "Bunny_Shose",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth4.bmp.015",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Shose_Mika",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap23.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 29.9,
+     "d90": 59.3,
+     "dmin": -2.3,
+     "dmax": 66.8,
+     "clip": 0.2,
+     "gap20": 72.2
+    },
+    "self_circum_mid": {
+     "circum": 0.252,
+     "hit_rate": 64.0,
+     "r_mean": 0.0628,
+     "r_max": 0.1178
+    }
+   },
+   "01L_Bunny_Sleeve_Low.001": {
+    "name": "01L_Bunny_Sleeve_Low.001",
+    "colls": [
+     "SubD.001"
+    ],
+    "v": 564,
+    "tris": 1120,
+    "bbox": [
+     0.8007,
+     0.0769,
+     0.062
+    ],
+    "z": [
+     0.938,
+     1.0
+    ],
+    "edge_med_mm": 7.94,
+    "edge_p95_mm": 20.67,
+    "mats": [
+     {
+      "name": "Bunny_Sleeve_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Sleeve_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 6.9,
+     "d90": 28.5,
+     "dmin": 1.2,
+     "dmax": 31.2,
+     "clip": 0.0,
+     "gap20": 14.5
+    },
+    "self_circum_mid": {
+     "circum": 0.4044,
+     "hit_rate": 100.0,
+     "r_mean": 0.0644,
+     "r_max": 0.1087
+    }
+   },
+   "01F_BunnyBand_Ear_Hi.001": {
+    "name": "01F_BunnyBand_Ear_Hi.001",
+    "colls": [
+     "BunnyEar.002"
+    ],
+    "v": 562,
+    "tris": 1088,
+    "bbox": [
+     0.2719,
+     0.1509,
+     0.1602
+    ],
+    "z": [
+     1.508,
+     1.668
+    ],
+    "edge_med_mm": 9.32,
+    "edge_p95_mm": 25.37,
+    "mats": [
+     {
+      "name": "Bunny_EarBand",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.013",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_EarBand",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap25.bmp.006"
+      ]
+     }
+    ],
+    "body": {
+     "d50": -275.5,
+     "d90": -203.7,
+     "dmin": -413.1,
+     "dmax": 411.6,
+     "clip": 94.3,
+     "gap20": 5.7
+    },
+    "self_circum_mid": null
+   },
+   "015_Bunny_Collar_Low.001": {
+    "name": "015_Bunny_Collar_Low.001",
+    "colls": [
+     "SubD.001"
+    ],
+    "v": 272,
+    "tris": 540,
+    "bbox": [
+     0.1038,
+     0.0866,
+     0.0537
+    ],
+    "z": [
+     1.23,
+     1.284
+    ],
+    "edge_med_mm": 11.89,
+    "edge_p95_mm": 17.84,
+    "mats": [
+     {
+      "name": "Bunny_Collar_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Collar_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 7.0,
+     "d90": 11.6,
+     "dmin": -0.0,
+     "dmax": 15.6,
+     "clip": 0.4,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.1901,
+     "hit_rate": 100.0,
+     "r_mean": 0.0303,
+     "r_max": 0.0387
+    }
+   },
+   "016_Bunny_NeckRibbon1_Low.001": {
+    "name": "016_Bunny_NeckRibbon1_Low.001",
+    "colls": [
+     "NeckRibbon_Hi.001"
+    ],
+    "v": 252,
+    "tris": 464,
+    "bbox": [
+     0.0962,
+     0.0251,
+     0.0421
+    ],
+    "z": [
+     1.223,
+     1.265
+    ],
+    "edge_med_mm": 5.27,
+    "edge_p95_mm": 10.81,
+    "mats": [
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     },
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 20.8,
+     "d90": 29.6,
+     "dmin": 9.4,
+     "dmax": 37.9,
+     "clip": 0.0,
+     "gap20": 53.2
+    },
+    "self_circum_mid": {
+     "circum": 0.0464,
+     "hit_rate": 26.0,
+     "r_mean": 0.028,
+     "r_max": 0.0491
+    }
+   },
+   "018_Bunny_NeckRibbon2_Hi.002": {
+    "name": "018_Bunny_NeckRibbon2_Hi.002",
+    "colls": [
+     "NeckRibbon_Hi.001"
+    ],
+    "v": 140,
+    "tris": 256,
+    "bbox": [
+     0.0649,
+     0.0334,
+     0.0408
+    ],
+    "z": [
+     1.205,
+     1.246
+    ],
+    "edge_med_mm": 6.61,
+    "edge_p95_mm": 8.02,
+    "mats": [
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     },
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 18.3,
+     "d90": 23.2,
+     "dmin": 14.8,
+     "dmax": 27.4,
+     "clip": 0.0,
+     "gap20": 27.1
+    },
+    "self_circum_mid": {
+     "circum": 0.0837,
+     "hit_rate": 38.0,
+     "r_mean": 0.0355,
+     "r_max": 0.0837
+    }
+   },
+   "01E_BunnyBand.002": {
+    "name": "01E_BunnyBand.002",
+    "colls": [
+     "BunnyEar.002"
+    ],
+    "v": 138,
+    "tris": 272,
+    "bbox": [
+     0.1971,
+     0.0346,
+     0.1078
+    ],
+    "z": [
+     1.419,
+     1.527
+    ],
+    "edge_med_mm": 10.39,
+    "edge_p95_mm": 24.64,
+    "mats": [
+     {
+      "name": "Bunny_EarBand",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.013",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_EarBand",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap25.bmp.006"
+      ]
+     }
+    ],
+    "body": {
+     "d50": -180.9,
+     "d90": 154.9,
+     "dmin": -216.3,
+     "dmax": 170.5,
+     "clip": 55.1,
+     "gap20": 44.9
+    },
+    "self_circum_mid": null
+   },
+   "01M_Bunny_Sleeve_Button_Low.001": {
+    "name": "01M_Bunny_Sleeve_Button_Low.001",
+    "colls": [
+     "SubD.001"
+    ],
+    "v": 52,
+    "tris": 96,
+    "bbox": [
+     0.761,
+     0.0142,
+     0.0148
+    ],
+    "z": [
+     0.959,
+     0.973
+    ],
+    "edge_med_mm": 5.12,
+    "edge_p95_mm": 5.91,
+    "mats": [
+     {
+      "name": "Bunny_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.016",
+       "ToonMap30.bmp"
+      ]
+     },
+     {
+      "name": "Black_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap23.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 14.0,
+     "d90": 18.8,
+     "dmin": 6.3,
+     "dmax": 20.5,
+     "clip": 0.0,
+     "gap20": 3.8
+    },
+    "self_circum_mid": {
+     "circum": 0.0266,
+     "hit_rate": 49.0,
+     "r_mean": 0.0087,
+     "r_max": 0.0318
+    }
+   }
+  }
+ },
+ "hina": {
+  "body": "00A_Body_Hina_Hi.006",
+  "body_v": 30281,
+  "body_z": [
+   -0.004,
+   1.231
+  ],
+  "body_h": 1.2355,
+  "body_sect": {
+   "胸 0.72": {
+    "ray_circum": 0.0386,
+    "hit": 51.0,
+    "r_mean": 0.012,
+    "r_max": 0.0263,
+    "z": 0.885
+   },
+   "腰 0.62": {
+    "ray_circum": 0.0273,
+    "hit": 79.0,
+    "r_mean": 0.0055,
+    "r_max": 0.0185,
+    "z": 0.762
+   },
+   "臀 0.55": {
+    "ray_circum": 0.087,
+    "hit": 47.0,
+    "r_mean": 0.0293,
+    "r_max": 0.0421,
+    "z": 0.675
+   },
+   "大腿 0.42": {
+    "ray_circum": 0.0795,
+    "hit": 28.0,
+    "r_mean": 0.0455,
+    "r_max": 0.0685,
+    "z": 0.515
+   },
+   "颈 0.82": {
+    "ray_circum": 0.3616,
+    "hit": 100.0,
+    "r_mean": 0.0576,
+    "r_max": 0.1225,
+    "z": 1.009
+   }
+  },
+  "parts": {
+   "01F_RevBunny_Glove_Hi": {
+    "name": "01F_RevBunny_Glove_Hi",
+    "colls": [
+     "Hi.001"
+    ],
+    "v": 8494,
+    "tris": 16916,
+    "bbox": [
+     0.9159,
+     0.0781,
+     0.0978
+    ],
+    "z": [
+     0.782,
+     0.879
+    ],
+    "edge_med_mm": 1.79,
+    "edge_p95_mm": 4.13,
+    "mats": [
+     {
+      "name": "ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.0,
+     "d90": 1.2,
+     "dmin": -0.5,
+     "dmax": 1.4,
+     "clip": 0.4,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.5552,
+     "hit_rate": 100.0,
+     "r_mean": 0.0884,
+     "r_max": 0.1178
+    }
+   },
+   "01G_RevBunny_Glove_Hi.001": {
+    "name": "01G_RevBunny_Glove_Hi.001",
+    "colls": [
+     "Hi.002"
+    ],
+    "v": 8494,
+    "tris": 16916,
+    "bbox": [
+     0.9159,
+     0.0781,
+     0.0978
+    ],
+    "z": [
+     0.782,
+     0.879
+    ],
+    "edge_med_mm": 1.79,
+    "edge_p95_mm": 4.13,
+    "mats": [
+     {
+      "name": "ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.0,
+     "d90": 1.2,
+     "dmin": -0.5,
+     "dmax": 1.4,
+     "clip": 0.4,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.5552,
+     "hit_rate": 100.0,
+     "r_mean": 0.0884,
+     "r_max": 0.1178
+    }
+   },
+   "01N_RevBunny_Under_Hi": {
+    "name": "01N_RevBunny_Under_Hi",
+    "colls": [
+     "Hi.001"
+    ],
+    "v": 7194,
+    "tris": 14264,
+    "bbox": [
+     0.2643,
+     0.1965,
+     0.9113
+    ],
+    "z": [
+     -0.008,
+     0.903
+    ],
+    "edge_med_mm": 7.33,
+    "edge_p95_mm": 18.79,
+    "mats": [
+     {
+      "name": "ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.1,
+     "d90": 3.6,
+     "dmin": -0.6,
+     "dmax": 9.7,
+     "clip": 0.6,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0697,
+     "hit_rate": 33.0,
+     "r_mean": 0.0333,
+     "r_max": 0.0459
+    }
+   },
+   "01O_RevBunny_Under_Hi.001": {
+    "name": "01O_RevBunny_Under_Hi.001",
+    "colls": [
+     "Hi.002"
+    ],
+    "v": 7194,
+    "tris": 14264,
+    "bbox": [
+     0.2643,
+     0.1965,
+     0.9113
+    ],
+    "z": [
+     -0.008,
+     0.903
+    ],
+    "edge_med_mm": 7.33,
+    "edge_p95_mm": 18.79,
+    "mats": [
+     {
+      "name": "ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.1,
+     "d90": 3.6,
+     "dmin": -0.6,
+     "dmax": 9.7,
+     "clip": 0.6,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0697,
+     "hit_rate": 33.0,
+     "r_mean": 0.0333,
+     "r_max": 0.0459
+    }
+   },
+   "01J_RevBunny_Top_Hi": {
+    "name": "01J_RevBunny_Top_Hi",
+    "colls": [
+     "Hi.001"
+    ],
+    "v": 4064,
+    "tris": 7948,
+    "bbox": [
+     0.7192,
+     0.1158,
+     0.2917
+    ],
+    "z": [
+     0.882,
+     1.174
+    ],
+    "edge_med_mm": 5.47,
+    "edge_p95_mm": 12.28,
+    "mats": [
+     {
+      "name": "ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 0.9,
+     "d90": 1.3,
+     "dmin": -0.5,
+     "dmax": 2.0,
+     "clip": 3.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4746,
+     "hit_rate": 100.0,
+     "r_mean": 0.0755,
+     "r_max": 0.1054
+    }
+   },
+   "01K_RevBunny_Top_Hi.001": {
+    "name": "01K_RevBunny_Top_Hi.001",
+    "colls": [
+     "Hi.002"
+    ],
+    "v": 4064,
+    "tris": 7948,
+    "bbox": [
+     0.7192,
+     0.1158,
+     0.2917
+    ],
+    "z": [
+     0.882,
+     1.174
+    ],
+    "edge_med_mm": 5.47,
+    "edge_p95_mm": 12.28,
+    "mats": [
+     {
+      "name": "ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 0.9,
+     "d90": 1.3,
+     "dmin": -0.5,
+     "dmax": 2.0,
+     "clip": 3.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4746,
+     "hit_rate": 100.0,
+     "r_mean": 0.0755,
+     "r_max": 0.1054
+    }
+   },
+   "01H_RevBunny_Glove_Low.001": {
+    "name": "01H_RevBunny_Glove_Low.001",
+    "colls": [
+     "Low.004"
+    ],
+    "v": 2108,
+    "tris": 4178,
+    "bbox": [
+     0.9166,
+     0.0787,
+     0.0984
+    ],
+    "z": [
+     0.781,
+     0.88
+    ],
+    "edge_med_mm": 3.68,
+    "edge_p95_mm": 8.73,
+    "mats": [
+     {
+      "name": "ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.2,
+     "d90": 1.5,
+     "dmin": -0.2,
+     "dmax": 2.0,
+     "clip": 0.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.5552,
+     "hit_rate": 100.0,
+     "r_mean": 0.0884,
+     "r_max": 0.1178
+    }
+   },
+   "01I_RevBunny_Glove_Low.002": {
+    "name": "01I_RevBunny_Glove_Low.002",
+    "colls": [
+     "Low.001"
+    ],
+    "v": 2108,
+    "tris": 4178,
+    "bbox": [
+     0.9166,
+     0.0787,
+     0.0984
+    ],
+    "z": [
+     0.781,
+     0.88
+    ],
+    "edge_med_mm": 3.68,
+    "edge_p95_mm": 8.73,
+    "mats": [
+     {
+      "name": "ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Glove",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.2,
+     "d90": 1.5,
+     "dmin": -0.2,
+     "dmax": 2.0,
+     "clip": 0.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.5552,
+     "hit_rate": 100.0,
+     "r_mean": 0.0884,
+     "r_max": 0.1178
+    }
+   },
+   "01P_RevBunny_Under_Low.002": {
+    "name": "01P_RevBunny_Under_Low.002",
+    "colls": [
+     "Low.004"
+    ],
+    "v": 1804,
+    "tris": 3544,
+    "bbox": [
+     0.2684,
+     0.2006,
+     0.9134
+    ],
+    "z": [
+     -0.009,
+     0.905
+    ],
+    "edge_med_mm": 15.13,
+    "edge_p95_mm": 38.8,
+    "mats": [
+     {
+      "name": "ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.9,
+     "d90": 4.3,
+     "dmin": -0.5,
+     "dmax": 12.2,
+     "clip": 0.6,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0698,
+     "hit_rate": 33.0,
+     "r_mean": 0.0333,
+     "r_max": 0.0463
+    }
+   },
+   "01Q_RevBunny_Under_Low.003": {
+    "name": "01Q_RevBunny_Under_Low.003",
+    "colls": [
+     "Low.001"
+    ],
+    "v": 1804,
+    "tris": 3544,
+    "bbox": [
+     0.2684,
+     0.2006,
+     0.9134
+    ],
+    "z": [
+     -0.009,
+     0.905
+    ],
+    "edge_med_mm": 15.13,
+    "edge_p95_mm": 38.8,
+    "mats": [
+     {
+      "name": "ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Under",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.9,
+     "d90": 4.3,
+     "dmin": -0.5,
+     "dmax": 12.2,
+     "clip": 0.6,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0698,
+     "hit_rate": 33.0,
+     "r_mean": 0.0333,
+     "r_max": 0.0463
+    }
+   },
+   "01L_RevBunny_Top_Low.002": {
+    "name": "01L_RevBunny_Top_Low.002",
+    "colls": [
+     "Low.004"
+    ],
+    "v": 1035,
+    "tris": 1982,
+    "bbox": [
+     0.7197,
+     0.1167,
+     0.2922
+    ],
+    "z": [
+     0.882,
+     1.175
+    ],
+    "edge_med_mm": 11.07,
+    "edge_p95_mm": 24.62,
+    "mats": [
+     {
+      "name": "ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.3,
+     "d90": 2.0,
+     "dmin": -2.2,
+     "dmax": 3.7,
+     "clip": 3.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4748,
+     "hit_rate": 100.0,
+     "r_mean": 0.0756,
+     "r_max": 0.1054
+    }
+   },
+   "01M_RevBunny_Top_Low.003": {
+    "name": "01M_RevBunny_Top_Low.003",
+    "colls": [
+     "Low.001"
+    ],
+    "v": 1035,
+    "tris": 1982,
+    "bbox": [
+     0.7197,
+     0.1167,
+     0.2922
+    ],
+    "z": [
+     0.882,
+     1.175
+    ],
+    "edge_med_mm": 11.07,
+    "edge_p95_mm": 24.62,
+    "mats": [
+     {
+      "name": "ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap31.bmp"
+      ]
+     },
+     {
+      "name": "White_ReverseBunny_Top",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 0.0,
+      "imgs": [
+       "matcap_cloth3.bmp.001",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 1.3,
+     "d90": 2.0,
+     "dmin": -2.2,
+     "dmax": 3.7,
+     "clip": 3.5,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.4748,
+     "hit_rate": 100.0,
+     "r_mean": 0.0756,
+     "r_max": 0.1054
+    }
+   },
+   "01B_Bunny_Sleeve_Low.002": {
+    "name": "01B_Bunny_Sleeve_Low.002",
+    "colls": [
+     "SubD.006"
+    ],
+    "v": 564,
+    "tris": 1120,
+    "bbox": [
+     0.7495,
+     0.0723,
+     0.0588
+    ],
+    "z": [
+     0.867,
+     0.925
+    ],
+    "edge_med_mm": 7.54,
+    "edge_p95_mm": 19.41,
+    "mats": [
+     {
+      "name": "Bunny_Sleeve_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Sleeve_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 5.8,
+     "d90": 26.1,
+     "dmin": 1.0,
+     "dmax": 28.9,
+     "clip": 0.0,
+     "gap20": 10.6
+    },
+    "self_circum_mid": {
+     "circum": 0.375,
+     "hit_rate": 100.0,
+     "r_mean": 0.0597,
+     "r_max": 0.1128
+    }
+   },
+   "01C_Bunny_Sleeve_Low.003": {
+    "name": "01C_Bunny_Sleeve_Low.003",
+    "colls": [
+     "SubD.011"
+    ],
+    "v": 564,
+    "tris": 1120,
+    "bbox": [
+     0.7495,
+     0.0723,
+     0.0588
+    ],
+    "z": [
+     0.867,
+     0.925
+    ],
+    "edge_med_mm": 7.54,
+    "edge_p95_mm": 19.41,
+    "mats": [
+     {
+      "name": "Bunny_Sleeve_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Sleeve_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 5.8,
+     "d90": 26.1,
+     "dmin": 1.0,
+     "dmax": 28.9,
+     "clip": 0.0,
+     "gap20": 10.6
+    },
+    "self_circum_mid": {
+     "circum": 0.375,
+     "hit_rate": 100.0,
+     "r_mean": 0.0597,
+     "r_max": 0.1128
+    }
+   },
+   "00P_Bunny_Collar_Low.002": {
+    "name": "00P_Bunny_Collar_Low.002",
+    "colls": [
+     "SubD.006"
+    ],
+    "v": 272,
+    "tris": 540,
+    "bbox": [
+     0.098,
+     0.0796,
+     0.0493
+    ],
+    "z": [
+     1.143,
+     1.192
+    ],
+    "edge_med_mm": 11.14,
+    "edge_p95_mm": 16.97,
+    "mats": [
+     {
+      "name": "Bunny_Collar_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Collar_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 4.4,
+     "d90": 9.0,
+     "dmin": -2.4,
+     "dmax": 12.4,
+     "clip": 3.7,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.1917,
+     "hit_rate": 100.0,
+     "r_mean": 0.0305,
+     "r_max": 0.0396
+    }
+   },
+   "00Q_Bunny_Collar_Low.003": {
+    "name": "00Q_Bunny_Collar_Low.003",
+    "colls": [
+     "SubD.011"
+    ],
+    "v": 272,
+    "tris": 540,
+    "bbox": [
+     0.098,
+     0.0796,
+     0.0493
+    ],
+    "z": [
+     1.143,
+     1.192
+    ],
+    "edge_med_mm": 11.14,
+    "edge_p95_mm": 16.97,
+    "mats": [
+     {
+      "name": "Bunny_Collar_Black",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     },
+     {
+      "name": "Bunny_Collar_White",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.017",
+       "ToonMap36.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 4.4,
+     "d90": 9.0,
+     "dmin": -2.4,
+     "dmax": 12.4,
+     "clip": 3.7,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.1917,
+     "hit_rate": 100.0,
+     "r_mean": 0.0305,
+     "r_max": 0.0396
+    }
+   },
+   "00R_Bunny_NeckRibbon1_Low.002": {
+    "name": "00R_Bunny_NeckRibbon1_Low.002",
+    "colls": [
+     "NeckRibbon_Hi.002"
+    ],
+    "v": 252,
+    "tris": 464,
+    "bbox": [
+     0.09,
+     0.0232,
+     0.0372
+    ],
+    "z": [
+     1.135,
+     1.172
+    ],
+    "edge_med_mm": 4.88,
+    "edge_p95_mm": 9.93,
+    "mats": [
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     },
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 10.2,
+     "d90": 20.4,
+     "dmin": -0.4,
+     "dmax": 26.8,
+     "clip": 0.8,
+     "gap20": 10.3
+    },
+    "self_circum_mid": {
+     "circum": 0.0424,
+     "hit_rate": 32.0,
+     "r_mean": 0.0211,
+     "r_max": 0.0475
+    }
+   },
+   "00S_Bunny_NeckRibbon1_Low.003": {
+    "name": "00S_Bunny_NeckRibbon1_Low.003",
+    "colls": [
+     "NeckRibbon_Hi.001"
+    ],
+    "v": 252,
+    "tris": 464,
+    "bbox": [
+     0.09,
+     0.0232,
+     0.0372
+    ],
+    "z": [
+     1.135,
+     1.172
+    ],
+    "edge_med_mm": 4.88,
+    "edge_p95_mm": 9.93,
+    "mats": [
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     },
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 10.2,
+     "d90": 20.4,
+     "dmin": -0.4,
+     "dmax": 26.8,
+     "clip": 0.8,
+     "gap20": 10.3
+    },
+    "self_circum_mid": {
+     "circum": 0.0424,
+     "hit_rate": 32.0,
+     "r_mean": 0.0211,
+     "r_max": 0.0475
+    }
+   },
+   "00T_Bunny_NeckRibbon1_Low.002": {
+    "name": "00T_Bunny_NeckRibbon1_Low.002",
+    "colls": [
+     "NeckRibbon_Low2.001"
+    ],
+    "v": 252,
+    "tris": 464,
+    "bbox": [
+     0.09,
+     0.0248,
+     0.0356
+    ],
+    "z": [
+     1.137,
+     1.172
+    ],
+    "edge_med_mm": 4.88,
+    "edge_p95_mm": 9.93,
+    "mats": [
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     },
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 10.8,
+     "d90": 19.8,
+     "dmin": 1.0,
+     "dmax": 27.0,
+     "clip": 0.0,
+     "gap20": 9.5
+    },
+    "self_circum_mid": {
+     "circum": 0.0448,
+     "hit_rate": 32.0,
+     "r_mean": 0.0223,
+     "r_max": 0.0511
+    }
+   },
+   "00U_Bunny_NeckRibbon1_Low.004": {
+    "name": "00U_Bunny_NeckRibbon1_Low.004",
+    "colls": [
+     "NeckRibbon_Low2.002"
+    ],
+    "v": 252,
+    "tris": 464,
+    "bbox": [
+     0.09,
+     0.0248,
+     0.0356
+    ],
+    "z": [
+     1.137,
+     1.172
+    ],
+    "edge_med_mm": 4.88,
+    "edge_p95_mm": 9.93,
+    "mats": [
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     },
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 10.8,
+     "d90": 19.8,
+     "dmin": 1.0,
+     "dmax": 27.0,
+     "clip": 0.0,
+     "gap20": 9.5
+    },
+    "self_circum_mid": {
+     "circum": 0.0448,
+     "hit_rate": 32.0,
+     "r_mean": 0.0223,
+     "r_max": 0.0511
+    }
+   },
+   "00V_Bunny_NeckRibbon2_Hi.002": {
+    "name": "00V_Bunny_NeckRibbon2_Hi.002",
+    "colls": [
+     "NeckRibbon_Hi.002"
+    ],
+    "v": 140,
+    "tris": 256,
+    "bbox": [
+     0.0607,
+     0.0307,
+     0.0359
+    ],
+    "z": [
+     1.119,
+     1.155
+    ],
+    "edge_med_mm": 6.02,
+    "edge_p95_mm": 7.23,
+    "mats": [
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     },
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 5.7,
+     "d90": 10.1,
+     "dmin": 1.2,
+     "dmax": 13.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.019,
+     "hit_rate": 46.0,
+     "r_mean": 0.0066,
+     "r_max": 0.0127
+    }
+   },
+   "00W_Bunny_NeckRibbon2_Hi.003": {
+    "name": "00W_Bunny_NeckRibbon2_Hi.003",
+    "colls": [
+     "NeckRibbon_Hi.001"
+    ],
+    "v": 140,
+    "tris": 256,
+    "bbox": [
+     0.0607,
+     0.0307,
+     0.0359
+    ],
+    "z": [
+     1.119,
+     1.155
+    ],
+    "edge_med_mm": 6.02,
+    "edge_p95_mm": 7.23,
+    "mats": [
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     },
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 5.7,
+     "d90": 10.1,
+     "dmin": 1.2,
+     "dmax": 13.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.019,
+     "hit_rate": 46.0,
+     "r_mean": 0.0066,
+     "r_max": 0.0127
+    }
+   },
+   "00X_Bunny_NeckRibbon2_Hi.002": {
+    "name": "00X_Bunny_NeckRibbon2_Hi.002",
+    "colls": [
+     "NeckRibbon_Low2.001"
+    ],
+    "v": 140,
+    "tris": 256,
+    "bbox": [
+     0.0607,
+     0.0333,
+     0.0335
+    ],
+    "z": [
+     1.122,
+     1.156
+    ],
+    "edge_med_mm": 6.02,
+    "edge_p95_mm": 7.23,
+    "mats": [
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     },
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 7.0,
+     "d90": 13.3,
+     "dmin": 2.8,
+     "dmax": 16.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0234,
+     "hit_rate": 40.0,
+     "r_mean": 0.0093,
+     "r_max": 0.0121
+    }
+   },
+   "00Y_Bunny_NeckRibbon2_Hi.004": {
+    "name": "00Y_Bunny_NeckRibbon2_Hi.004",
+    "colls": [
+     "NeckRibbon_Low2.002"
+    ],
+    "v": 140,
+    "tris": 256,
+    "bbox": [
+     0.0607,
+     0.0333,
+     0.0335
+    ],
+    "z": [
+     1.122,
+     1.156
+    ],
+    "edge_med_mm": 6.02,
+    "edge_p95_mm": 7.23,
+    "mats": [
+     {
+      "name": "NeckRIbbon_BunnyToki",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap30.bmp",
+       "matcap_cloth4.bmp.001"
+      ]
+     },
+     {
+      "name": "Black_NeckRibbon",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "ToonMap23.bmp",
+       "tex_Bunny_Mika.png"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 7.0,
+     "d90": 13.3,
+     "dmin": 2.8,
+     "dmax": 16.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0234,
+     "hit_rate": 40.0,
+     "r_mean": 0.0093,
+     "r_max": 0.0121
+    }
+   },
+   "01D_Bunny_Sleeve_Button_Low.002": {
+    "name": "01D_Bunny_Sleeve_Button_Low.002",
+    "colls": [
+     "SubD.006"
+    ],
+    "v": 52,
+    "tris": 96,
+    "bbox": [
+     0.7121,
+     0.0133,
+     0.0139
+    ],
+    "z": [
+     0.886,
+     0.9
+    ],
+    "edge_med_mm": 4.79,
+    "edge_p95_mm": 5.53,
+    "mats": [
+     {
+      "name": "Bunny_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.016",
+       "ToonMap30.bmp"
+      ]
+     },
+     {
+      "name": "Black_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap23.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 12.7,
+     "d90": 17.2,
+     "dmin": 5.5,
+     "dmax": 18.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0453,
+     "hit_rate": 49.0,
+     "r_mean": 0.0148,
+     "r_max": 0.0349
+    }
+   },
+   "01E_Bunny_Sleeve_Button_Low.003": {
+    "name": "01E_Bunny_Sleeve_Button_Low.003",
+    "colls": [
+     "SubD.011"
+    ],
+    "v": 52,
+    "tris": 96,
+    "bbox": [
+     0.7121,
+     0.0133,
+     0.0139
+    ],
+    "z": [
+     0.886,
+     0.9
+    ],
+    "edge_med_mm": 4.79,
+    "edge_p95_mm": 5.53,
+    "mats": [
+     {
+      "name": "Bunny_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "matcap_cloth4.bmp.016",
+       "ToonMap30.bmp"
+      ]
+     },
+     {
+      "name": "Black_SleeveButton",
+      "base": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "alpha": 1.0,
+      "imgs": [
+       "//textures\\matcap_skin4.bmp.005",
+       "ToonMap23.bmp"
+      ]
+     }
+    ],
+    "body": {
+     "d50": 12.7,
+     "d90": 17.2,
+     "dmin": 5.5,
+     "dmax": 18.8,
+     "clip": 0.0,
+     "gap20": 0.0
+    },
+    "self_circum_mid": {
+     "circum": 0.0453,
+     "hit_rate": 49.0,
+     "r_mean": 0.0148,
+     "r_max": 0.0349
+    }
+   }
+  }
+ }
+}

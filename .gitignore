@@ -1,0 +1,31 @@
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender assets — tracked by assets/MANIFEST.md, too large and licence-bound for git
+*.blend
+*.blend1
+*.pmx
+*.pmd
+*.fbx
+*.obj
+*.mtl
+
+# Texture packs and regenerable renders
+hina_tex/
+pose_renders/
+textures/
+*.png.map
+
+# Local scratch / archived experiment data
+data/
+out/
+_archive_site_ascii/
+site_ascii/
+工地_解算器/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

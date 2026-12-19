@@ -1,0 +1,8 @@
+[目标人形] verts=870 faces=930
+[源人形] verts=870 faces=930
+[双层壳] 2 层
+[L5] shell0 δ=5mm: d50=5.0mm 贴触=11.7% 穿模=0.0% 空鼓(>20mm)=0.3% flip=0  0.0s
+[L5] shell1 δ=12mm: d50=9.5mm 贴触=1.4% 穿模=0.0% 空鼓(>20mm)=2.3% flip=0  0.0s
+[渲染] shell0
+[渲染] shell1
+[档] <LBT_DATA>\g4_bench_L5.blend

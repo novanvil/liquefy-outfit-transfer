@@ -1,0 +1,9 @@
+[场景] 源直管 32x16 r=0.12 L=1.0
+L2p smooth90 δ=5mm: clip=0.0% gap=0.0% 带内=99.4% flip=59/1024 应变p99=91.8%
+L2p smooth90 δ=12mm: clip=0.0% gap=0.0% 带内=100.0% flip=31/1024 应变p99=92.74%
+L2p sharp90 δ=5mm: clip=0.0% gap=0.0% 带内=100.0% flip=480/1024 应变p99=17.94%
+L2p sharp90 δ=12mm: clip=0.0% gap=0.0% 带内=100.0% flip=490/1024 应变p99=19.68%
+[渲染] g4_l2p_src_straight.png
+[渲染] g4_l2p_smooth90_result.png
+[渲染] g4_l2p_sharp90_result.png
+[档] <LBT_DATA>\g4_bench_L2p.blend

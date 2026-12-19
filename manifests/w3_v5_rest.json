@@ -1,0 +1,18 @@
+{
+ "01R_Shose_Hina_Hi": {
+  "d50": 6.0,
+  "d95": 10.0,
+  "touching": 0.0,
+  "over30": 0.0,
+  "moved": 4513,
+  "total": 11926
+ },
+ "00K_Glove_Hi": {
+  "d50": 0.8,
+  "d95": 2.5,
+  "touching": 60.9,
+  "over30": 0.0,
+  "moved": 4767,
+  "total": 8494
+ }
+}

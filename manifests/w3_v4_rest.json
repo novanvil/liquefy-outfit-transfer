@@ -1,0 +1,23 @@
+{
+ "01N_Panty_Hi": {
+  "moved": true,
+  "d50": 9.3,
+  "d95": 21.2,
+  "touching": 9.7,
+  "over30": 0.0
+ },
+ "00Z_Belt": {
+  "moved": true,
+  "d50": 12.5,
+  "d95": 55.0,
+  "touching": 8.5,
+  "over30": 19.9
+ },
+ "00K_Glove_Hi": {
+  "moved": true,
+  "d50": 0.8,
+  "d95": 2.6,
+  "touching": 58.3,
+  "over30": 0.0
+ }
+}

@@ -1,0 +1,164 @@
+========== A) hi1.blend (Hina 源) bunny 相关 ==========
+  00G_Heart_Nippless.001           v=228    GARMENT  colls=['Heart_Black.002']
+  00G_Heart_Nippless.003           v=228    GARMENT  colls=['Heart_Black.010']
+  00G_Heart_Nippless.004           v=228    GARMENT  colls=['Heart_Black.003']
+  00H_Heart_Nippless.002           v=228    GARMENT  colls=['Heart_White.004']
+  00H_Heart_Nippless.004           v=228    GARMENT  colls=['Heart_White.010']
+  00H_Heart_Nippless.006           v=228    GARMENT  colls=['Heart_White.001']
+  00I_Heart_Nippless.003           v=114    GARMENT  colls=['Heart_Black.002']
+  00I_Heart_Nippless.005           v=114    GARMENT  colls=['Heart_Black.010']
+  00I_Heart_Nippless.007           v=114    GARMENT  colls=['Heart_Black.003']
+  00J_Heart_Nippless.001           v=114    GARMENT  colls=['Heart_White.004']
+  00J_Heart_Nippless.004           v=114    GARMENT  colls=['Heart_White.010']
+  00J_Heart_Nippless.006           v=228    GARMENT  colls=['Heart_Black.004']
+  00J_Heart_Nippless.007           v=114    GARMENT  colls=['Heart_White.001']
+  00K_Heart_Nippless.008           v=228    GARMENT  colls=['Heart_White.006']
+  00L_Heart_Nippless.002           v=114    GARMENT  colls=['Heart_Black.004']
+  00M_Heart_Nippless.003           v=114    GARMENT  colls=['Heart_White.006']
+  00P_Bunny_Collar_Low.002         v=272    GARMENT  colls=['SubD.006']
+  00Q_Bunny_Collar_Low.003         v=272    GARMENT  colls=['SubD.011']
+  00R_Bunny_NeckRibbon1_Low.002    v=252    GARMENT  colls=['NeckRibbon_Hi.002']
+  00S_Bunny_NeckRibbon1_Low.003    v=252    GARMENT  colls=['NeckRibbon_Hi.001']
+  00T_Bunny_NeckRibbon1_Low.002    v=252    GARMENT  colls=['NeckRibbon_Low2.001']
+  00U_Bunny_NeckRibbon1_Low.004    v=252    GARMENT  colls=['NeckRibbon_Low2.002']
+  00V_Bunny_NeckRibbon2_Hi.002     v=140    GARMENT  colls=['NeckRibbon_Hi.002']
+  00W_Bunny_NeckRibbon2_Hi.003     v=140    GARMENT  colls=['NeckRibbon_Hi.001']
+  00X_Bunny_NeckRibbon2_Hi.002     v=140    GARMENT  colls=['NeckRibbon_Low2.001']
+  00Y_Bunny_NeckRibbon2_Hi.004     v=140    GARMENT  colls=['NeckRibbon_Low2.002']
+  00Z_BunnyBand.002                v=138    GARMENT  colls=['BunnyEar.001']
+  010_BunnyBand.003                v=138    GARMENT  colls=['BunnyEar.003']
+  011_BunnyBand_Ear_Hi.001         v=562    GARMENT  colls=['BunnyEar.003']
+  012_BunnyBand_Ear_Hi.003         v=562    GARMENT  colls=['BunnyEar.001']
+  013_BunnyShose_Hi                v=3666   GARMENT  colls=['Bunny_Hi.002']
+  014_BunnyShose_Hi.001            v=3666   GARMENT  colls=['Bunny_Hi.003']
+  015_BunnyShose_Low.002           v=930    GARMENT  colls=['Bunny_Low.005']
+  016_BunnyShose_Low.003           v=930    GARMENT  colls=['Bunny_Low.001']
+  017_BunnySuit_Hi                 v=7525   GARMENT  colls=['Bunny_Hi.002']
+  018_BunnySuit_Hi.001             v=7525   GARMENT  colls=['Bunny_Hi.003']
+  019_BunnySuit_Low.001            v=1922   GARMENT  colls=['Bunny_Low.001']
+  01A_BunnySuit_Low.003            v=1922   GARMENT  colls=['Bunny_Low.005']
+  01B_Bunny_Sleeve_Low.002         v=564    GARMENT  colls=['SubD.006']
+  01C_Bunny_Sleeve_Low.003         v=564    GARMENT  colls=['SubD.011']
+  01D_Bunny_Sleeve_Button_Low.002  v=52     GARMENT  colls=['SubD.006']
+  01D_バニー耳親.010                    v=34     RB  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01E_Bunny_Sleeve_Button_Low.003  v=52     GARMENT  colls=['SubD.011']
+  01E_バニー耳1.L.010                  v=8      RB  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01F_RevBunny_Glove_Hi            v=8494   GARMENT  colls=['Hi.001']
+  01F_バニー耳2.L.010                  v=8      RB  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01G_RevBunny_Glove_Hi.001        v=8494   GARMENT  colls=['Hi.002']
+  01G_バニー耳1.R.010                  v=8      RB  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01H_RevBunny_Glove_Low.001       v=2108   GARMENT  colls=['Low.004']
+  01H_バニー耳2.R.010                  v=8      RB  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01I_RevBunny_Glove_Low.002       v=2108   GARMENT  colls=['Low.001']
+  01J_RevBunny_Top_Hi              v=4064   GARMENT  colls=['Hi.001']
+  01K_RevBunny_Top_Hi.001          v=4064   GARMENT  colls=['Hi.002']
+  01L_RevBunny_Top_Low.002         v=1035   GARMENT  colls=['Low.004']
+  01M_RevBunny_Top_Low.003         v=1035   GARMENT  colls=['Low.001']
+  01N_RevBunny_Under_Hi            v=7194   GARMENT  colls=['Hi.001']
+  01O_RevBunny_Under_Hi.001        v=7194   GARMENT  colls=['Hi.002']
+  01P_RevBunny_Under_Low.002       v=1804   GARMENT  colls=['Low.004']
+  01Q_RevBunny_Under_Low.003       v=1804   GARMENT  colls=['Low.001']
+  ---- 合计 59（服装 54 / 刚体 5）
+  ---- 族清单 ----
+    00G_Heart_Nippless           实例=3 v=[228, 228, 228] 
+    00H_Heart_Nippless           实例=3 v=[228, 228, 228] 
+    00I_Heart_Nippless           实例=3 v=[114, 114, 114] 
+    00J_Heart_Nippless           实例=4 v=[114, 114, 228, 114] 
+    00K_Heart_Nippless           实例=1 v=[228] 
+    00L_Heart_Nippless           实例=1 v=[114] 
+    00M_Heart_Nippless           实例=1 v=[114] 
+    00P_Bunny_Collar_Low         实例=1 v=[272] 
+    00Q_Bunny_Collar_Low         实例=1 v=[272] 
+    00R_Bunny_NeckRibbon1_Low    实例=1 v=[252] 
+    00S_Bunny_NeckRibbon1_Low    实例=1 v=[252] 
+    00T_Bunny_NeckRibbon1_Low    实例=1 v=[252] 
+    00U_Bunny_NeckRibbon1_Low    实例=1 v=[252] 
+    00V_Bunny_NeckRibbon2_Hi     实例=1 v=[140] 
+    00W_Bunny_NeckRibbon2_Hi     实例=1 v=[140] 
+    00X_Bunny_NeckRibbon2_Hi     实例=1 v=[140] 
+    00Y_Bunny_NeckRibbon2_Hi     实例=1 v=[140] 
+    00Z_BunnyBand                实例=1 v=[138] 
+    010_BunnyBand                实例=1 v=[138] 
+    011_BunnyBand_Ear_Hi         实例=1 v=[562] 
+    012_BunnyBand_Ear_Hi         实例=1 v=[562] 
+    013_BunnyShose_Hi            实例=1 v=[3666] 
+    014_BunnyShose_Hi            实例=1 v=[3666] 
+    015_BunnyShose_Low           实例=1 v=[930] 
+    016_BunnyShose_Low           实例=1 v=[930] 
+    017_BunnySuit_Hi             实例=1 v=[7525] 
+    018_BunnySuit_Hi             实例=1 v=[7525] 
+    019_BunnySuit_Low            实例=1 v=[1922] 
+    01A_BunnySuit_Low            实例=1 v=[1922] 
+    01B_Bunny_Sleeve_Low         实例=1 v=[564] 
+    01C_Bunny_Sleeve_Low         实例=1 v=[564] 
+    01D_Bunny_Sleeve_Button_Low  实例=1 v=[52] 
+    01D_バニー耳親                    实例=1 v=[34] RB
+    01E_Bunny_Sleeve_Button_Low  实例=1 v=[52] 
+    01E_バニー耳1                    实例=1 v=[8] RB
+    01F_RevBunny_Glove_Hi        实例=1 v=[8494] 
+    01F_バニー耳2                    实例=1 v=[8] RB
+    01G_RevBunny_Glove_Hi        实例=1 v=[8494] 
+    01G_バニー耳1                    实例=1 v=[8] RB
+    01H_RevBunny_Glove_Low       实例=1 v=[2108] 
+    01H_バニー耳2                    实例=1 v=[8] RB
+    01I_RevBunny_Glove_Low       实例=1 v=[2108] 
+    01J_RevBunny_Top_Hi          实例=1 v=[4064] 
+    01K_RevBunny_Top_Hi          实例=1 v=[4064] 
+    01L_RevBunny_Top_Low         实例=1 v=[1035] 
+    01M_RevBunny_Top_Low         实例=1 v=[1035] 
+    01N_RevBunny_Under_Hi        实例=1 v=[7194] 
+    01O_RevBunny_Under_Hi        实例=1 v=[7194] 
+    01P_RevBunny_Under_Low       实例=1 v=[1804] 
+    01Q_RevBunny_Under_Low       实例=1 v=[1804] 
+
+========== B) g4_bunny_liquefy_fixed.blend 现状 ==========
+  Hina_Bunny_迁移: 31 件
+    00P_Bunny_Collar_Low.002         v=272    z=[1.227,1.276] hide=False
+    00Q_Bunny_Collar_Low.003         v=272    z=[1.227,1.276] hide=False
+    00R_Bunny_NeckRibbon1_Low.002    v=252    z=[1.224,1.264] hide=False
+    00S_Bunny_NeckRibbon1_Low.003    v=252    z=[1.224,1.264] hide=False
+    00T_Bunny_NeckRibbon1_Low.002    v=252    z=[1.225,1.264] hide=False
+    00U_Bunny_NeckRibbon1_Low.004    v=252    z=[1.225,1.264] hide=False
+    00V_Bunny_NeckRibbon2_Hi.002     v=140    z=[1.219,1.238] hide=False
+    00W_Bunny_NeckRibbon2_Hi.003     v=140    z=[1.219,1.238] hide=False
+    00X_Bunny_NeckRibbon2_Hi.002     v=140    z=[1.220,1.239] hide=False
+    00Y_Bunny_NeckRibbon2_Hi.004     v=140    z=[1.220,1.239] hide=False
+    01B_Bunny_Sleeve_Low.002         v=564    z=[0.938,1.008] hide=False
+    01C_Bunny_Sleeve_Low.003         v=564    z=[0.938,1.008] hide=False
+    01D_Bunny_Sleeve_Button_Low.002  v=52     z=[0.965,0.982] hide=False
+    01D_バニー耳親.010                    v=34     z=[0.039,0.066] hide=False
+    01E_Bunny_Sleeve_Button_Low.003  v=52     z=[0.965,0.982] hide=False
+    01E_バニー耳1.L.010                  v=8      z=[0.100,0.130] hide=False
+    01F_RevBunny_Glove_Hi            v=8494   z=[0.847,0.947] hide=False
+    01F_バニー耳2.L.010                  v=8      z=[0.223,0.240] hide=False
+    01G_RevBunny_Glove_Hi.001        v=8494   z=[0.847,0.947] hide=False
+    01G_バニー耳1.R.010                  v=8      z=[0.093,0.130] hide=False
+    01H_RevBunny_Glove_Low.001       v=2108   z=[0.847,0.946] hide=False
+    01H_バニー耳2.R.010                  v=8      z=[0.223,0.240] hide=False
+    01I_RevBunny_Glove_Low.002       v=2108   z=[0.847,0.946] hide=False
+    01J_RevBunny_Top_Hi              v=4064   z=[0.958,1.290] hide=False
+    01K_RevBunny_Top_Hi.001          v=4064   z=[0.958,1.290] hide=False
+    01L_RevBunny_Top_Low.002         v=1035   z=[0.958,1.290] hide=False
+    01M_RevBunny_Top_Low.003         v=1035   z=[0.958,1.290] hide=False
+    01N_RevBunny_Under_Hi            v=7194   z=[-0.003,0.961] hide=False
+    01O_RevBunny_Under_Hi.001        v=7194   z=[-0.003,0.961] hide=False
+    01P_RevBunny_Under_Low.002       v=1804   z=[-0.003,0.963] hide=False
+    01Q_RevBunny_Under_Low.003       v=1804   z=[-0.003,0.963] hide=False
+  ---- 全场景 bunny 相关（不在 Hina_Bunny_迁移 的）----
+    016_Bunny_NeckRibbon1_Low.001    v=252    z=[1.223,1.265] colls=['NeckRibbon_Hi.001']
+    018_Bunny_NeckRibbon2_Hi.002     v=140    z=[1.205,1.246] colls=['NeckRibbon_Hi.001']
+    01E_BunnyBand.002                v=138    z=[1.419,1.527] colls=['BunnyEar.002']
+    01F_BunnyBand_Ear_Hi.001         v=562    z=[1.508,1.668] colls=['BunnyEar.002']
+    01N_RevBunny_Glove.002           v=8630   z=[0.848,0.951] colls=['ReverseBunny.001']
+    01O_RevBunny_Top.002             v=4572   z=[0.955,1.264] colls=['ReverseBunny.001']
+    01P_RevBunny_Under.002           v=7842   z=[-0.009,0.935] colls=['ReverseBunny.001']
+    015_Bunny_Collar_Low.001         v=272    z=[1.230,1.284] colls=['SubD.001']
+    01G_BunnyShose.002               v=3694   z=[-0.063,0.067] colls=['Bunny_Hi']
+    01H_BunnySuit.002                v=8293   z=[0.795,1.161] colls=['Bunny_Hi']
+    01L_Bunny_Sleeve_Low.001         v=564    z=[0.938,1.000] colls=['SubD.001']
+    01M_Bunny_Sleeve_Button_Low.001  v=52     z=[0.959,0.973] colls=['SubD.001']
+    020_バニー耳親.003                    v=34     z=[-0.033,0.033] colls=['RigidBodyWorld', 'バニー耳物理_BunnyEar.Physics.001 5.002']
+    021_バニー耳1.L.003                  v=8      z=[-0.058,0.058] colls=['RigidBodyWorld', 'バニー耳物理_BunnyEar.Physics.001 5.002']
+    022_バニー耳2.L.003                  v=8      z=[-0.079,0.079] colls=['RigidBodyWorld', 'バニー耳物理_BunnyEar.Physics.001 5.002']
+    023_バニー耳1.R.003                  v=8      z=[-0.058,0.058] colls=['RigidBodyWorld', 'バニー耳物理_BunnyEar.Physics.001 5.002']
+    024_バニー耳2.R.003                  v=8      z=[-0.079,0.079] colls=['RigidBodyWorld', 'バニー耳物理_BunnyEar.Physics.001 5.002']

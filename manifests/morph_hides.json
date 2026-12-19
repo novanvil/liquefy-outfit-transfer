@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {"garment": "01N_Panty_Hi.001", "zone": "裆部深褶区", "metric": "cond_p99=570.8", "hide": "材质ON/OFF morph（裙遮挡区）", "status": "候选"},
+    {"garment": "01F_NeckBelt_Low.003", "zone": "项圈扣接缝", "metric": "cond_p99=1456.0", "hide": "接缝区morph微调", "status": "候选"},
+    {"garment": "01R_Shose_Hina_Hi", "zone": "鞋内底/脚踝", "metric": "flip=1335（目视不可见）", "hide": "袜+鞋遮挡区，无需morph", "status": "目视豁免"},
+    {"garment": "022_Coat", "zone": "罩摆下缘", "metric": "层间净空待裙同框复核", "hide": "待复核", "status": "pending"},
+    {"garment": "01B_Jacket.007", "zone": "袖口金边", "metric": "层间间隙4mm约束已生效", "hide": "无", "status": "PASS"}
+  ],
+  "notes": "F5 残差 morph 台账（GOAL3 最后一步）。flip 微观畸变目视全不可见（双执行体像素级交叉验证）；仅内裤/项圈 cond 异常集中记 morph 候选；鞋豁免。"
+}

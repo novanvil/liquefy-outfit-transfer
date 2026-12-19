@@ -1,0 +1,36 @@
+[兔女郎件] 31: ['00P_Bunny_Collar_Low.002', '00Q_Bunny_Collar_Low.003', '00R_Bunny_NeckRibbon1_Low.002', '00S_Bunny_NeckRibbon1_Low.003', '00T_Bunny_NeckRibbon1_Low.002', '00U_Bunny_NeckRibbon1_Low.004', '00V_Bunny_NeckRibbon2_Hi.002', '00W_Bunny_NeckRibbon2_Hi.003', '00X_Bunny_NeckRibbon2_Hi.002', '00Y_Bunny_NeckRibbon2_Hi.004', '01B_Bunny_Sleeve_Low.002', '01C_Bunny_Sleeve_Low.003']
+[append] 31（link 31）
+[Hina 素体] 00A_Body_Hina_Hi.006 30281 v
+[迁移] 00P_Bunny_Collar_Low         d50=   -6.4mm 穿模= 66.9% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00Q_Bunny_Collar_Low         d50=   -6.4mm 穿模= 66.9% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00R_Bunny_NeckRibbon1_Low    d50=    2.8mm 穿模= 29.4% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00S_Bunny_NeckRibbon1_Low    d50=    2.8mm 穿模= 29.4% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00T_Bunny_NeckRibbon1_Low    d50=    3.1mm 穿模= 24.6% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00U_Bunny_NeckRibbon1_Low    d50=    3.1mm 穿模= 24.6% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00V_Bunny_NeckRibbon2_Hi     d50=    3.8mm 穿模=  7.1% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00W_Bunny_NeckRibbon2_Hi     d50=    3.8mm 穿模=  7.1% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00X_Bunny_NeckRibbon2_Hi     d50=    5.4mm 穿模=  7.1% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 00Y_Bunny_NeckRibbon2_Hi     d50=    5.4mm 穿模=  7.1% 空鼓(>20mm)=  0.0%  0.0s
+[迁移] 01B_Bunny_Sleeve_Low         d50=   25.0mm 穿模=  0.0% 空鼓(>20mm)= 65.6%  0.0s
+[迁移] 01C_Bunny_Sleeve_Low         d50=   25.0mm 穿模=  0.0% 空鼓(>20mm)= 65.6%  0.0s
+[迁移] 01D_Bunny_Sleeve_Button_Low  d50=   25.1mm 穿模=  0.0% 空鼓(>20mm)= 84.6%  0.0s
+[迁移] 01D_バニー耳親                    d50=   30.9mm 穿模=  0.0% 空鼓(>20mm)= 82.4%  0.0s
+[迁移] 01E_Bunny_Sleeve_Button_Low  d50=   25.1mm 穿模=  0.0% 空鼓(>20mm)= 84.6%  0.0s
+[迁移] 01E_バニー耳1                    d50=   46.9mm 穿模=  0.0% 空鼓(>20mm)=100.0%  0.0s
+[迁移] 01F_RevBunny_Glove_Hi        d50=   32.8mm 穿模=  0.0% 空鼓(>20mm)= 89.0%  0.2s
+[迁移] 01F_バニー耳2                    d50=   56.3mm 穿模=  0.0% 空鼓(>20mm)=100.0%  0.0s
+[迁移] 01G_RevBunny_Glove_Hi        d50=   32.8mm 穿模=  0.0% 空鼓(>20mm)= 89.0%  0.2s
+[迁移] 01G_バニー耳1                    d50=   46.9mm 穿模=  0.0% 空鼓(>20mm)=100.0%  0.0s
+[迁移] 01H_RevBunny_Glove_Low       d50=   32.9mm 穿模=  0.0% 空鼓(>20mm)= 88.9%  0.1s
+[迁移] 01H_バニー耳2                    d50=   56.3mm 穿模=  0.0% 空鼓(>20mm)=100.0%  0.0s
+[迁移] 01I_RevBunny_Glove_Low       d50=   32.9mm 穿模=  0.0% 空鼓(>20mm)= 88.9%  0.0s
+[迁移] 01J_RevBunny_Top_Hi          d50=    4.0mm 穿模=  8.7% 空鼓(>20mm)= 30.7%  0.1s
+[迁移] 01K_RevBunny_Top_Hi          d50=    4.0mm 穿模=  8.7% 空鼓(>20mm)= 30.7%  0.1s
+[迁移] 01L_RevBunny_Top_Low         d50=    5.2mm 穿模= 10.3% 空鼓(>20mm)= 30.3%  0.0s
+[迁移] 01M_RevBunny_Top_Low         d50=    5.2mm 穿模= 10.3% 空鼓(>20mm)= 30.3%  0.0s
+[迁移] 01N_RevBunny_Under_Hi        d50=    2.1mm 穿模=  2.1% 空鼓(>20mm)=  0.0%  0.2s
+[迁移] 01O_RevBunny_Under_Hi        d50=    2.1mm 穿模=  2.1% 空鼓(>20mm)=  0.0%  0.2s
+[迁移] 01P_RevBunny_Under_Low       d50=    2.2mm 穿模=  3.2% 空鼓(>20mm)=  0.0%  0.1s
+[迁移] 01Q_RevBunny_Under_Low       d50=    2.2mm 穿模=  3.2% 空鼓(>20mm)=  0.0%  0.1s
+[视图] BaseBody + 兔女郎可见，其余隐藏
+[档] <LBT_DATA>\g4_bunny_on_aris.blend

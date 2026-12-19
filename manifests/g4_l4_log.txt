@@ -1,0 +1,8 @@
+== L4 球→花生 ==
+[花生] tgt=1 v=162
+L4 shell0 δ=5mm: clip=2.47% gap=75.31% 带内=0.0% flip=0/320 应变p99=38.6% d50=27.6
+L4 shell1 δ=12mm: clip=0.0% gap=40.74% 带内=16.0% flip=0/320 应变p99=38.55% d50=31.2
+[渲染] g4_l4_peanut_target
+[渲染] g4_l4_r_L4_0
+[渲染] g4_l4_r_L4_1
+[档] <LBT_DATA>\g4_bench_L4.blend

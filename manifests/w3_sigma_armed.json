@@ -1,0 +1,80 @@
+{
+ "01B_Jacket": "TOPO 9735/2450",
+ "01N_Panty_Hi": {
+  "flip": 0,
+  "n": 4800,
+  "med": 1.0,
+  "cond_p99": 1.0,
+  "fit": {
+   "chuanmo": 24.9,
+   "d50": 11.2,
+   "konggu": 67.7
+  }
+ },
+ "00Z_Belt": {
+  "flip": 0,
+  "n": 2288,
+  "med": 1.0,
+  "cond_p99": 1.0,
+  "fit": {
+   "chuanmo": 45.2,
+   "d50": 3.0,
+   "konggu": 49.9
+  }
+ },
+ "022_Coat": {
+  "flip": 62,
+  "n": 752,
+  "med": 1.255,
+  "cond_p99": 25.73,
+  "fit": {
+   "chuanmo": 0.2,
+   "d50": 71.2,
+   "konggu": 98.1
+  }
+ },
+ "01R_Shose_Hina_Hi": {
+  "flip": 1834,
+  "n": 21576,
+  "med": 1.089,
+  "cond_p99": 63.77,
+  "fit": {
+   "chuanmo": 17.2,
+   "d50": 5.6,
+   "konggu": 68.1
+  }
+ },
+ "00K_Glove_Hi": {
+  "flip": 0,
+  "n": 16916,
+  "med": 1.0,
+  "cond_p99": 1.0,
+  "fit": {
+   "chuanmo": 0.0,
+   "d50": 62.8,
+   "konggu": 100.0
+  }
+ },
+ "013_Button": {
+  "flip": 0,
+  "n": 4928,
+  "med": 1.0,
+  "cond_p99": 1.0,
+  "fit": {
+   "chuanmo": 28.6,
+   "d50": 13.5,
+   "konggu": 71.4
+  }
+ },
+ "01F_NeckBelt_Low": {
+  "flip": 7,
+  "n": 480,
+  "med": 1.166,
+  "cond_p99": 734.35,
+  "fit": {
+   "chuanmo": 23.6,
+   "d50": 7.6,
+   "konggu": 65.4
+  }
+ }
+}

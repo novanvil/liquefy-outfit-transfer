@@ -1,0 +1,15 @@
+{
+ "Heart_Nippless": "NO_AFTER",
+ "band-aid": {
+  "flip": 0,
+  "n": 640,
+  "med": 1.0,
+  "cond_p99": 1.0
+ },
+ "Wing2ACC": {
+  "flip": 0,
+  "n": 256,
+  "med": 1.0,
+  "cond_p99": 1.0
+ }
+}

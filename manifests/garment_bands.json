@@ -1,0 +1,11 @@
+{
+  "01B_Jacket":   {"lo_mm": 5,  "hi_mm": 40},
+  "013_Button":   {"lo_mm": 8,  "hi_mm": 20},
+  "01S_Skirt_Hi": {"lo_mm": 5,  "hi_mm": 35},
+  "01N_Panty_Hi": {"lo_mm": 1.5, "hi_mm": 8},
+  "00Z_Belt":     {"lo_mm": 6,  "hi_mm": 18},
+  "01F_NeckBelt": {"lo_mm": 3,  "hi_mm": 10},
+  "022_Coat":     {"lo_mm": 20, "hi_mm": 120},
+  "01R_Shose":    {"lo_mm": 2,  "hi_mm": 10},
+  "00K_Glove":    {"lo_mm": 0.8, "hi_mm": 2.5}
+}

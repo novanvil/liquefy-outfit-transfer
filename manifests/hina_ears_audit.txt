@@ -1,0 +1,281 @@
+========== Hina 工程全部耳相关 MESH ==========
+  011_BunnyBand_Ear_Hi.001           v=562    tri=1088   【真网格】  colls=['BunnyEar.003']
+  012_BunnyBand_Ear_Hi.003           v=562    tri=1088   【真网格】  colls=['BunnyEar.001']
+  006_Cat_Ear.001                    v=283    tri=535    【真网格】  colls=['SubD.004']
+  003_Cat_Ear.002                    v=283    tri=535    【真网格】  colls=['SubD.007']
+  003_Cat_Ear.006                    v=283    tri=535    【真网格】  colls=['SubD.019']
+  003_Cat_Ear.008                    v=283    tri=535    【真网格】  colls=['SubD.002']
+  001_Head_Ear_002.001               v=258    tri=488    【真网格】  colls=['Head.003']
+  001_Head_Ear_002.004               v=258    tri=488    【真网格】  colls=['Head.011']
+  001_Head_Ear_002.006               v=258    tri=488    【真网格】  colls=['Head.013']
+  003_Head_Ear_002.002               v=258    tri=488    【真网格】  colls=['Head.005']
+  00G_Heart_Nippless.003             v=228    tri=448    【真网格】  colls=['Heart_Black.010']
+  00G_Heart_Nippless.004             v=228    tri=448    【真网格】  colls=['Heart_Black.003']
+  00H_Heart_Nippless.004             v=228    tri=448    【真网格】  colls=['Heart_White.010']
+  00H_Heart_Nippless.006             v=228    tri=448    【真网格】  colls=['Heart_White.001']
+  00J_Heart_Nippless.006             v=228    tri=448    【真网格】  colls=['Heart_Black.004']
+  00G_Heart_Nippless.001             v=228    tri=448    【真网格】  colls=['Heart_Black.002']
+  00H_Heart_Nippless.002             v=228    tri=448    【真网格】  colls=['Heart_White.004']
+  00K_Heart_Nippless.008             v=228    tri=448    【真网格】  colls=['Heart_White.006']
+  004_Cat_EarHair.006                v=219    tri=340    【真网格】  colls=['Cat.011']
+  004_Cat_EarHair.008                v=219    tri=340    【真网格】  colls=['Cat.001']
+  007_Cat_EarHair.001                v=219    tri=340    【真网格】  colls=['Cat.004']
+  004_Cat_EarHair.002                v=219    tri=340    【真网格】  colls=['Cat.002']
+  00Z_BunnyBand.002                  v=138    tri=272    【真网格】  colls=['BunnyEar.001']
+  010_BunnyBand.003                  v=138    tri=272    【真网格】  colls=['BunnyEar.003']
+  00I_Heart_Nippless.005             v=114    tri=224    【真网格】  colls=['Heart_Black.010']
+  00I_Heart_Nippless.007             v=114    tri=224    【真网格】  colls=['Heart_Black.003']
+  00J_Heart_Nippless.004             v=114    tri=224    【真网格】  colls=['Heart_White.010']
+  00J_Heart_Nippless.007             v=114    tri=224    【真网格】  colls=['Heart_White.001']
+  00I_Heart_Nippless.003             v=114    tri=224    【真网格】  colls=['Heart_Black.002']
+  00J_Heart_Nippless.001             v=114    tri=224    【真网格】  colls=['Heart_White.004']
+  00L_Heart_Nippless.002             v=114    tri=224    【真网格】  colls=['Heart_Black.004']
+  00M_Heart_Nippless.003             v=114    tri=224    【真网格】  colls=['Heart_White.006']
+  018_右耳１.003                        v=34     tri=64     【刚体】  colls=['Ear.006', 'RigidBodyWorld']
+  019_右耳２.003                        v=34     tri=64     【刚体】  colls=['Ear.006', 'RigidBodyWorld']
+  01A_左耳１.003                        v=34     tri=64     【刚体】  colls=['Ear.006', 'RigidBodyWorld']
+  01B_左耳２.003                        v=34     tri=64     【刚体】  colls=['Ear.006', 'RigidBodyWorld']
+  018_右耳１.006                        v=34     tri=64     【刚体】  colls=['Ear.021', 'RigidBodyWorld']
+  019_右耳２.006                        v=34     tri=64     【刚体】  colls=['Ear.021', 'RigidBodyWorld']
+  01A_左耳１.006                        v=34     tri=64     【刚体】  colls=['Ear.021', 'RigidBodyWorld']
+  01B_左耳２.006                        v=34     tri=64     【刚体】  colls=['Ear.021', 'RigidBodyWorld']
+  018_右耳１.008                        v=34     tri=64     【刚体】  colls=['Ear.025', 'RigidBodyWorld']
+  018_右耳１.015                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  018_右耳１.016                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  019_右耳２.008                        v=34     tri=64     【刚体】  colls=['Ear.025', 'RigidBodyWorld']
+  019_右耳２.015                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  019_右耳２.016                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01A_左耳１.008                        v=34     tri=64     【刚体】  colls=['Ear.025', 'RigidBodyWorld']
+  01A_左耳１.015                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01B_左耳２.008                        v=34     tri=64     【刚体】  colls=['Ear.025', 'RigidBodyWorld']
+  01B_左耳２.015                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  018_右耳１.001                        v=34     tri=64     【刚体】  colls=['Ear.003', 'RigidBodyWorld']
+  018_右耳１.010                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  019_右耳１.007                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  019_右耳１.017                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  019_右耳２.001                        v=34     tri=64     【刚体】  colls=['Ear.003', 'RigidBodyWorld']
+  019_右耳２.010                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01A_右耳２.007                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01A_右耳２.017                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01A_左耳１.001                        v=34     tri=64     【刚体】  colls=['Ear.003', 'RigidBodyWorld']
+  01A_左耳１.010                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01A_左耳１.016                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01B_左耳１.007                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01B_左耳１.017                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01B_左耳２.001                        v=34     tri=64     【刚体】  colls=['Ear.003', 'RigidBodyWorld']
+  01B_左耳２.010                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01B_左耳２.016                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01C_左耳２.007                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01C_左耳２.017                        v=34     tri=64     【刚体】  colls=['RigidBodyWorld']
+  01D_バニー耳親.010                      v=34     tri=64     【刚体】  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01E_バニー耳1.L.010                    v=8      tri=12     【刚体】  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01F_バニー耳2.L.010                    v=8      tri=12     【刚体】  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01G_バニー耳1.R.010                    v=8      tri=12     【刚体】  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+  01H_バニー耳2.R.010                    v=8      tri=12     【刚体】  colls=['バニー耳物理_BunnyEar.Physics.001 5.001', 'RigidBodyWorld']
+
+========== 分组：真网格耳 / 刚体耳 ==========
+真网格耳 32 件:
+    011_BunnyBand_Ear_Hi.001           v=562    tri=1088  
+    012_BunnyBand_Ear_Hi.003           v=562    tri=1088  
+    006_Cat_Ear.001                    v=283    tri=535   
+    003_Cat_Ear.002                    v=283    tri=535   
+    003_Cat_Ear.006                    v=283    tri=535   
+    003_Cat_Ear.008                    v=283    tri=535   
+    001_Head_Ear_002.001               v=258    tri=488   
+    001_Head_Ear_002.004               v=258    tri=488   
+    001_Head_Ear_002.006               v=258    tri=488   
+    003_Head_Ear_002.002               v=258    tri=488   
+    00G_Heart_Nippless.003             v=228    tri=448   
+    00G_Heart_Nippless.004             v=228    tri=448   
+    00H_Heart_Nippless.004             v=228    tri=448   
+    00H_Heart_Nippless.006             v=228    tri=448   
+    00J_Heart_Nippless.006             v=228    tri=448   
+    00G_Heart_Nippless.001             v=228    tri=448   
+    00H_Heart_Nippless.002             v=228    tri=448   
+    00K_Heart_Nippless.008             v=228    tri=448   
+    004_Cat_EarHair.006                v=219    tri=340   
+    004_Cat_EarHair.008                v=219    tri=340   
+    007_Cat_EarHair.001                v=219    tri=340   
+    004_Cat_EarHair.002                v=219    tri=340   
+    00Z_BunnyBand.002                  v=138    tri=272   
+    010_BunnyBand.003                  v=138    tri=272   
+    00I_Heart_Nippless.005             v=114    tri=224   
+    00I_Heart_Nippless.007             v=114    tri=224   
+    00J_Heart_Nippless.004             v=114    tri=224   
+    00J_Heart_Nippless.007             v=114    tri=224   
+    00I_Heart_Nippless.003             v=114    tri=224   
+    00J_Heart_Nippless.001             v=114    tri=224   
+    00L_Heart_Nippless.002             v=114    tri=224   
+    00M_Heart_Nippless.003             v=114    tri=224   
+刚体代理 41 件:
+    018_右耳１.003                        v=34     (刚体盒)
+    019_右耳２.003                        v=34     (刚体盒)
+    01A_左耳１.003                        v=34     (刚体盒)
+    01B_左耳２.003                        v=34     (刚体盒)
+    018_右耳１.006                        v=34     (刚体盒)
+    019_右耳２.006                        v=34     (刚体盒)
+    01A_左耳１.006                        v=34     (刚体盒)
+    01B_左耳２.006                        v=34     (刚体盒)
+    018_右耳１.008                        v=34     (刚体盒)
+    018_右耳１.015                        v=34     (刚体盒)
+    018_右耳１.016                        v=34     (刚体盒)
+    019_右耳２.008                        v=34     (刚体盒)
+    019_右耳２.015                        v=34     (刚体盒)
+    019_右耳２.016                        v=34     (刚体盒)
+    01A_左耳１.008                        v=34     (刚体盒)
+    01A_左耳１.015                        v=34     (刚体盒)
+    01B_左耳２.008                        v=34     (刚体盒)
+    01B_左耳２.015                        v=34     (刚体盒)
+    018_右耳１.001                        v=34     (刚体盒)
+    018_右耳１.010                        v=34     (刚体盒)
+    019_右耳１.007                        v=34     (刚体盒)
+    019_右耳１.017                        v=34     (刚体盒)
+    019_右耳２.001                        v=34     (刚体盒)
+    019_右耳２.010                        v=34     (刚体盒)
+    01A_右耳２.007                        v=34     (刚体盒)
+    01A_右耳２.017                        v=34     (刚体盒)
+    01A_左耳１.001                        v=34     (刚体盒)
+    01A_左耳１.010                        v=34     (刚体盒)
+    01A_左耳１.016                        v=34     (刚体盒)
+    01B_左耳１.007                        v=34     (刚体盒)
+    01B_左耳１.017                        v=34     (刚体盒)
+    01B_左耳２.001                        v=34     (刚体盒)
+    01B_左耳２.010                        v=34     (刚体盒)
+    01B_左耳２.016                        v=34     (刚体盒)
+    01C_左耳２.007                        v=34     (刚体盒)
+    01C_左耳２.017                        v=34     (刚体盒)
+    01D_バニー耳親.010                      v=34     (刚体盒)
+    01E_バニー耳1.L.010                    v=8      (刚体盒)
+    01F_バニー耳2.L.010                    v=8      (刚体盒)
+    01G_バニー耳1.R.010                    v=8      (刚体盒)
+    01H_バニー耳2.R.010                    v=8      (刚体盒)
+
+========== 真网格耳 详情 ==========
+  -- 011_BunnyBand_Ear_Hi.001 --
+     v=562 tri=1088  bbox=[0.2424 0.1050 0.1726]  z=[1.408 1.580]
+     材质=['Bunny_EarBand', 'White_EarBand'] alpha=[1.0, 1.0] 形态键=无
+     colls=['BunnyEar.003']
+  -- 012_BunnyBand_Ear_Hi.003 --
+     v=562 tri=1088  bbox=[0.2424 0.1050 0.1726]  z=[1.408 1.580]
+     材质=['Bunny_EarBand', 'White_EarBand'] alpha=[1.0, 1.0] 形态键=无
+     colls=['BunnyEar.001']
+  -- 006_Cat_Ear.001 --
+     v=283 tri=535  bbox=[0.0740 0.0527 0.0860]  z=[1.346 1.432]
+     材质=['Cat_Ear'] alpha=[0.0] 形态键=无
+     colls=['SubD.004']
+  -- 003_Cat_Ear.002 --
+     v=283 tri=535  bbox=[0.0740 0.0527 0.0860]  z=[1.346 1.432]
+     材质=['Cat_Ear'] alpha=[0.0] 形态键=无
+     colls=['SubD.007']
+  -- 003_Cat_Ear.006 --
+     v=283 tri=535  bbox=[0.0740 0.0527 0.0860]  z=[1.346 1.432]
+     材质=['Cat_Ear'] alpha=[0.0] 形态键=无
+     colls=['SubD.019']
+  -- 003_Cat_Ear.008 --
+     v=283 tri=535  bbox=[0.0740 0.0527 0.0860]  z=[1.346 1.432]
+     材质=['Cat_Ear'] alpha=[0.0] 形态键=无
+     colls=['SubD.002']
+  -- 001_Head_Ear_002.001 --
+     v=258 tri=488  bbox=[0.1606 0.0254 0.0435]  z=[1.238 1.282]
+     材质=['Head'] alpha=[1.0] 形态键=无
+     colls=['Head.003']
+  -- 001_Head_Ear_002.004 --
+     v=258 tri=488  bbox=[0.1606 0.0254 0.0435]  z=[1.238 1.282]
+     材质=['Head'] alpha=[1.0] 形态键=无
+     colls=['Head.011']
+  -- 001_Head_Ear_002.006 --
+     v=258 tri=488  bbox=[0.1606 0.0254 0.0435]  z=[1.238 1.282]
+     材质=['Head'] alpha=[1.0] 形态键=无
+     colls=['Head.013']
+  -- 003_Head_Ear_002.002 --
+     v=258 tri=488  bbox=[0.1606 0.0254 0.0435]  z=[1.238 1.282]
+     材质=['Head'] alpha=[1.0] 形态键=无
+     colls=['Head.005']
+  -- 00G_Heart_Nippless.003 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_Black.010']
+  -- 00G_Heart_Nippless.004 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_Black.003']
+  -- 00H_Heart_Nippless.004 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_White.010']
+  -- 00H_Heart_Nippless.006 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_White.001']
+  -- 00J_Heart_Nippless.006 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_Black.004']
+  -- 00G_Heart_Nippless.001 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_Black.002']
+  -- 00H_Heart_Nippless.002 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_White.004']
+  -- 00K_Heart_Nippless.008 --
+     v=228 tri=448  bbox=[0.1166 0.0167 0.0233]  z=[1.049 1.073]
+     材质=['Heart_Nippless', 'White_Heart_Nippless'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_ハートニプレス', '大_ニプレス', '大_胸', '小_胸', '胸寄せ', '胸寄せ.L', '胸寄せ.R']
+     colls=['Heart_White.006']
+  -- 004_Cat_EarHair.006 --
+     v=219 tri=340  bbox=[0.0466 0.0288 0.0447]  z=[1.367 1.412]
+     材质=['Cat_EarHair'] alpha=[0.0] 形态键=无
+     colls=['Cat.011']
+  -- 004_Cat_EarHair.008 --
+     v=219 tri=340  bbox=[0.0466 0.0288 0.0447]  z=[1.367 1.412]
+     材质=['Cat_EarHair'] alpha=[0.0] 形态键=无
+     colls=['Cat.001']
+  -- 007_Cat_EarHair.001 --
+     v=219 tri=340  bbox=[0.0466 0.0288 0.0447]  z=[1.367 1.412]
+     材质=['Cat_EarHair'] alpha=[0.0] 形态键=无
+     colls=['Cat.004']
+  -- 004_Cat_EarHair.002 --
+     v=219 tri=340  bbox=[0.0466 0.0288 0.0447]  z=[1.367 1.412]
+     材质=['Cat_EarHair'] alpha=[0.0] 形态键=无
+     colls=['Cat.002']
+  -- 00Z_BunnyBand.002 --
+     v=138 tri=272  bbox=[0.1808 0.0473 0.1342]  z=[1.288 1.422]
+     材质=['White_EarBand', 'Bunny_EarBand'] alpha=[1.0, 1.0] 形态键=无
+     colls=['BunnyEar.001']
+  -- 010_BunnyBand.003 --
+     v=138 tri=272  bbox=[0.1808 0.0473 0.1342]  z=[1.288 1.422]
+     材质=['White_EarBand', 'Bunny_EarBand'] alpha=[1.0, 1.0] 形态键=无
+     colls=['BunnyEar.003']
+  -- 00I_Heart_Nippless.005 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_Black.010']
+  -- 00I_Heart_Nippless.007 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_Black.003']
+  -- 00J_Heart_Nippless.004 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_White.010']
+  -- 00J_Heart_Nippless.007 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_White.001']
+  -- 00I_Heart_Nippless.003 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_Black.002']
+  -- 00J_Heart_Nippless.001 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_White.004']
+  -- 00L_Heart_Nippless.002 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_Black.004']
+  -- 00M_Heart_Nippless.003 --
+     v=114 tri=224  bbox=[0.0206 0.0192 0.0077]  z=[0.810 0.818]
+     材质=['Under_Heart_Nippless', 'White_Under_Heart_Nipple'] alpha=[1.0, 1.0] 形态键=['Basis', 'ON_下ハート', '大_下ハート']
+     colls=['Heart_White.006']

@@ -1,0 +1,34 @@
+{
+ "smooth90_shsm_L0": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 99.4,
+  "flip": 59,
+  "n": 1024,
+  "strain_p99": 91.8
+ },
+ "smooth90_shsm_L1": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 31,
+  "n": 1024,
+  "strain_p99": 92.74
+ },
+ "sharp90_shsh_L0": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 480,
+  "n": 1024,
+  "strain_p99": 17.94
+ },
+ "sharp90_shsh_L1": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 490,
+  "n": 1024,
+  "strain_p99": 19.68
+ }
+}

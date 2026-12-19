@@ -1,0 +1,67 @@
+{
+ "01B_Jacket": "TOPO 9735/2450",
+ "013_Button": {
+  "flip": 0,
+  "n": 4928,
+  "med_scale": 1.0,
+  "s1_p99": 1.0,
+  "cond_p99": 1.0,
+  "sj_min": 1.0
+ },
+ "01S_Skirt_Hi": {
+  "flip": 0,
+  "n": 3288,
+  "med_scale": 1.0,
+  "s1_p99": 1.0,
+  "cond_p99": 1.0,
+  "sj_min": 1.0
+ },
+ "01N_Panty_Hi": {
+  "flip": 0,
+  "n": 4800,
+  "med_scale": 1.0,
+  "s1_p99": 1.0,
+  "cond_p99": 1.0,
+  "sj_min": 1.0
+ },
+ "00Z_Belt": {
+  "flip": 0,
+  "n": 2288,
+  "med_scale": 1.0,
+  "s1_p99": 1.0,
+  "cond_p99": 1.0,
+  "sj_min": 1.0
+ },
+ "01F_NeckBelt_Low": {
+  "flip": 34,
+  "n": 480,
+  "med_scale": 1.209,
+  "s1_p99": 3.879,
+  "cond_p99": 734.35,
+  "sj_min": -1.0
+ },
+ "022_Coat": {
+  "flip": 62,
+  "n": 752,
+  "med_scale": 1.255,
+  "s1_p99": 9.653,
+  "cond_p99": 25.73,
+  "sj_min": -1.0
+ },
+ "01R_Shose_Hina_Hi": {
+  "flip": 3447,
+  "n": 21576,
+  "med_scale": 1.098,
+  "s1_p99": 4.04,
+  "cond_p99": 69.12,
+  "sj_min": -1.0
+ },
+ "00K_Glove_Hi": {
+  "flip": 0,
+  "n": 16916,
+  "med_scale": 1.0,
+  "s1_p99": 1.0,
+  "cond_p99": 1.0,
+  "sj_min": 1.0
+ }
+}

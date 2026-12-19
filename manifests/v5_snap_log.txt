@@ -1,0 +1,12 @@
+import ok
+opened warped
+bvh ready
+[snap] 00Z_Belt moved 1275 / 1275
+[Hi] 00Z_Belt {'d50': 5931.2, 'd95': 5995.2, 'touching': 0.0, 'over30': 100.0, 'moved': 1275}
+[snap] 013_Button moved 2492 / 2492
+[Hi] 013_Button {'d50': 7931.6, 'd95': 7980.3, 'touching': 0.0, 'over30': 100.0, 'moved': 2492}
+[snap] 01B_Jacket moved 9735 / 9735
+[Hi] 01B_Jacket {'d50': 4922.9, 'd95': 4998.3, 'touching': 0.0, 'over30': 100.0, 'moved': 9735}
+[snap] 022_Coat moved 420 / 420
+[Hi] 022_Coat {'d50': 19734.6, 'd95': 19994.4, 'touching': 0.0, 'over30': 100.0, 'moved': 420}
+[saved] <LBT_DATA>\w3_v5_hiprecision.blend

@@ -1,0 +1,18 @@
+{
+ "results": {
+  "01B_Jacket": {
+   "band": {
+    "lo_mm": 5,
+    "hi_mm": 40
+   },
+   "d50": 6.8,
+   "d95": 39.0,
+   "in_band": 94.3,
+   "touching": 0.2,
+   "over_hi": 0.1,
+   "iters": 18,
+   "last_in": 586
+  }
+ },
+ "history_note": "收敛循环，非固定轮数"
+}

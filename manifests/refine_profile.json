@@ -1,0 +1,15 @@
+{
+  "iterations": 6,
+  "relax_step_limit_mm": 4.0,
+  "diffusion_lambda": 0.35,
+  "diffusion_rounds_per_iter": 2,
+  "band_check": true,
+  "sigma_check_every": 2,
+  "barrier_tol_mm": 0.5,
+  "strain_budget_pct": 5.0,
+  "arap_rounds": 2,
+  "layer_relations": {
+    "022_Coat": ["01S_Skirt_Hi.001", 5.0],
+    "01B_Jacket.007": ["01S_Skirt_Hi.001", 4.0]
+  }
+}

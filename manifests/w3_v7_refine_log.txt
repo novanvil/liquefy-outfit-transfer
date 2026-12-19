@@ -1,0 +1,23 @@
+[load] w3_v5_hiprecision.blend
+[layer] 022_Coat → 参考 01S_Skirt_Hi.001（间隙 5.0mm）
+[layer] 01B_Jacket.007 → 参考 01S_Skirt_Hi.001（间隙 4.0mm）
+[refine] 01B_Jacket       it00 穿内=508   超带=12    钳位=701   残深=4.11mm
+[refine] 01B_Jacket       it01 穿内=517   超带=21    钳位=704   残深=4.72mm
+[refine] 01B_Jacket       it02 穿内=522   超带=19    钳位=696   残深=4.26mm
+[refine] 01B_Jacket       it03 穿内=539   超带=17    钳位=697   残深=4.90mm
+[refine] 01B_Jacket       it04 穿内=575   超带=17    钳位=698   残深=4.99mm
+[refine] 01B_Jacket       it05 穿内=619   超带=15    钳位=697   残深=4.96mm
+[refine] 01B_Jacket       it06 穿内=665   超带=14    钳位=696   残深=4.99mm
+[refine] 01B_Jacket       it07 穿内=685   超带=14    钳位=700   残深=4.96mm
+[refine] 01B_Jacket       it08 穿内=734   超带=15    钳位=700   残深=4.98mm
+[refine] 01B_Jacket       it09 穿内=782   超带=15    钳位=702   残深=4.99mm
+[refine] 01B_Jacket       it10 穿内=781   超带=15    钳位=707   残深=4.97mm
+[refine] 01B_Jacket       it11 穿内=777   超带=15    钳位=709   残深=4.99mm
+[refine] 01B_Jacket       it12 穿内=794   超带=15    钳位=707   残深=4.99mm
+[refine] 01B_Jacket       it13 穿内=807   超带=14    钳位=707   残深=4.99mm
+[refine] 01B_Jacket       it14 穿内=773   超带=13    钳位=706   残深=4.98mm
+[refine] 01B_Jacket       it15 穿内=691   超带=13    钳位=711   残深=5.00mm
+[refine] 01B_Jacket       it16 穿内=640   超带=13    钳位=714   残深=4.97mm
+[refine] 01B_Jacket       it17 穿内=586   超带=13    钳位=717   残深=4.91mm
+[done] 01B_Jacket       d50=   6.8 d95=  39.0 带内= 94.3% 贴触=  0.2% 超带=  0.1% 迭代=18
+[saved] 0\_archive_site_ascii\w3_v5_hiprecision.blend

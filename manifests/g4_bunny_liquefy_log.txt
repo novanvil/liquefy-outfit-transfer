@@ -1,0 +1,36 @@
+[配置] GARMENTS=31 件
+[load] src=30281 dst=36307 garments=31
+[warp] 128s 完成 31 件
+[贴合] 00P_Bunny_Collar_Low.002       d50=    6.5mm 穿模= 27.9% 空鼓(>20)=  0.0%
+[贴合] 00Q_Bunny_Collar_Low.003       d50=    6.5mm 穿模= 27.9% 空鼓(>20)=  0.0%
+[贴合] 00R_Bunny_NeckRibbon1_Low.002  d50=   21.4mm 穿模=  0.0% 空鼓(>20)= 56.7%
+[贴合] 00S_Bunny_NeckRibbon1_Low.003  d50=   21.4mm 穿模=  0.0% 空鼓(>20)= 56.7%
+[贴合] 00T_Bunny_NeckRibbon1_Low.002  d50=   21.5mm 穿模=  0.0% 空鼓(>20)= 57.9%
+[贴合] 00U_Bunny_NeckRibbon1_Low.004  d50=   21.5mm 穿模=  0.0% 空鼓(>20)= 57.9%
+[贴合] 00V_Bunny_NeckRibbon2_Hi.002   d50=   17.8mm 穿模=  0.0% 空鼓(>20)= 42.9%
+[贴合] 00W_Bunny_NeckRibbon2_Hi.003   d50=   17.8mm 穿模=  0.0% 空鼓(>20)= 42.9%
+[贴合] 00X_Bunny_NeckRibbon2_Hi.002   d50=   19.7mm 穿模=  0.0% 空鼓(>20)= 47.1%
+[贴合] 00Y_Bunny_NeckRibbon2_Hi.004   d50=   19.7mm 穿模=  0.0% 空鼓(>20)= 47.1%
+[贴合] 01B_Bunny_Sleeve_Low.002       d50=    7.3mm 穿模=  0.0% 空鼓(>20)= 13.7%
+[贴合] 01C_Bunny_Sleeve_Low.003       d50=    7.3mm 穿模=  0.0% 空鼓(>20)= 13.7%
+[贴合] 01D_Bunny_Sleeve_Button_Low.002 d50=   14.2mm 穿模=  0.0% 空鼓(>20)=  3.8%
+[贴合] 01E_Bunny_Sleeve_Button_Low.003 d50=   14.2mm 穿模=  0.0% 空鼓(>20)=  3.8%
+[贴合] 01F_RevBunny_Glove_Hi          d50=    0.5mm 穿模=  9.6% 空鼓(>20)=  0.0%
+[贴合] 01G_RevBunny_Glove_Hi.001      d50=    0.5mm 穿模=  9.6% 空鼓(>20)=  0.0%
+[贴合] 01H_RevBunny_Glove_Low.001     d50=    0.7mm 穿模=  6.0% 空鼓(>20)=  0.0%
+[贴合] 01I_RevBunny_Glove_Low.002     d50=    0.7mm 穿模=  6.0% 空鼓(>20)=  0.0%
+[贴合] 01J_RevBunny_Top_Hi            d50=    0.9mm 穿模= 26.7% 空鼓(>20)=  6.9%
+[贴合] 01K_RevBunny_Top_Hi.001        d50=    0.9mm 穿模= 26.7% 空鼓(>20)=  6.9%
+[贴合] 01L_RevBunny_Top_Low.002       d50=    1.4mm 穿模= 19.9% 空鼓(>20)=  7.7%
+[贴合] 01M_RevBunny_Top_Low.003       d50=    1.4mm 穿模= 19.9% 空鼓(>20)=  7.7%
+[贴合] 01N_RevBunny_Under_Hi          d50=   -0.8mm 穿模= 48.7% 空鼓(>20)=  0.1%
+[贴合] 01O_RevBunny_Under_Hi.001      d50=   -0.8mm 穿模= 48.7% 空鼓(>20)=  0.1%
+[贴合] 01P_RevBunny_Under_Low.002     d50=   -0.2mm 穿模= 45.0% 空鼓(>20)=  0.4%
+[贴合] 01Q_RevBunny_Under_Low.003     d50=   -0.2mm 穿模= 45.0% 空鼓(>20)=  0.4%
+[贴合] 01D_バニー耳親.010                  d50=   37.6mm 穿模=  0.0% 空鼓(>20)=100.0%
+[贴合] 01E_バニー耳1.L.010                d50=   24.4mm 穿模= 12.5% 空鼓(>20)= 75.0%
+[贴合] 01F_バニー耳2.L.010                d50=   12.7mm 穿模=  0.0% 空鼓(>20)= 37.5%
+[贴合] 01G_バニー耳1.R.010                d50=   24.4mm 穿模= 12.5% 空鼓(>20)= 75.0%
+[贴合] 01H_バニー耳2.R.010                d50=   12.7mm 穿模=  0.0% 空鼓(>20)= 37.5%
+[集合] 31 件入 Hina_Bunny_迁移
+[档] <LBT_DATA>\g4_bunny_liquefy.blend

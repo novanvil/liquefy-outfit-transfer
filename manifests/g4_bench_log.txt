@@ -1,0 +1,10 @@
+== L1 球→椭球 ==
+L1 shell_L0 δ=5mm: clip=0.0% gap=0.0% 带内=100.0% flip=0/320 应变p99=18.26% cond=1.13
+L1 shell_L1 δ=12mm: clip=0.0% gap=0.0% 带内=100.0% flip=0/320 应变p99=18.04% cond=1.13
+== L2 球→C型 ==
+L2 shell_L0.001 δ=5mm: clip=0.0% gap=0.0% 带内=100.0% flip=90/320 应变p99=100.0% cond=110981.31
+L2 shell_L1.001 δ=12mm: clip=0.0% gap=0.0% 带内=100.0% flip=86/320 应变p99=100.0% cond=359234591.07
+== L3 椭球→C型 ==
+L3 shell_L0.002 δ=5mm: clip=0.0% gap=0.0% 带内=100.0% flip=81/320 应变p99=100.0% cond=409451580.07
+L3 shell_L1.002 δ=12mm: clip=0.0% gap=0.0% 带内=100.0% flip=92/320 应变p99=100.0% cond=334007460.59
+[档] <LBT_DATA>\g4_bench_L1L3.blend

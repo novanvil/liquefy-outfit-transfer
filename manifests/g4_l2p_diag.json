@@ -1,0 +1,22 @@
+{
+ "smooth90_0": {
+  "flip": 0,
+  "total": 1024,
+  "strain_p99": 31.87
+ },
+ "smooth90_1": {
+  "flip": 0,
+  "total": 1024,
+  "strain_p99": 36.49
+ },
+ "sharp90_0": {
+  "flip": 608,
+  "total": 1024,
+  "strain_p99": 189.95
+ },
+ "sharp90_1": {
+  "flip": 608,
+  "total": 1024,
+  "strain_p99": 190.27
+ }
+}

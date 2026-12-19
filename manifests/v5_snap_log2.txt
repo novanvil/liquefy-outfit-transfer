@@ -1,0 +1,5 @@
+[snap] 00Z_Belt {'d50': 10.9, 'd95': 18.0, 'touching': 0.0, 'over30': 0.0, 'moved': 924, 'total': 1275}
+[snap] 013_Button {'d50': 20.0, 'd95': 20.0, 'touching': 0.0, 'over30': 0.0, 'moved': 2198, 'total': 2492}
+[snap] 01B_Jacket {'d50': 6.5, 'd95': 40.0, 'touching': 0.0, 'over30': 10.1, 'moved': 4519, 'total': 9735}
+[snap] 022_Coat {'d50': 70.4, 'd95': 120.0, 'touching': 0.0, 'over30': 72.9, 'moved': 195, 'total': 420}
+[saved] <LBT_DATA>\w3_v5_hiprecision.blend

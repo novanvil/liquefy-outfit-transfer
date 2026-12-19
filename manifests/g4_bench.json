@@ -1,0 +1,56 @@
+{
+ "L1_shell_L0": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 0,
+  "n_tris": 320,
+  "strain_p99": 18.26,
+  "cond_max": 1.13
+ },
+ "L1_shell_L1": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 0,
+  "n_tris": 320,
+  "strain_p99": 18.04,
+  "cond_max": 1.13
+ },
+ "L2_shell_L0.001": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 90,
+  "n_tris": 320,
+  "strain_p99": 100.0,
+  "cond_max": 110981.31
+ },
+ "L2_shell_L1.001": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 86,
+  "n_tris": 320,
+  "strain_p99": 100.0,
+  "cond_max": 359234591.07
+ },
+ "L3_shell_L0.002": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 81,
+  "n_tris": 320,
+  "strain_p99": 100.0,
+  "cond_max": 409451580.07
+ },
+ "L3_shell_L1.002": {
+  "clip": 0.0,
+  "gap": 0.0,
+  "in_band": 100.0,
+  "flip": 92,
+  "n_tris": 320,
+  "strain_p99": 100.0,
+  "cond_max": 334007460.59
+ }
+}

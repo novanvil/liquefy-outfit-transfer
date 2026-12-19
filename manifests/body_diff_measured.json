@@ -1,0 +1,38 @@
+{
+ "hina": {
+  "shoulder_half": 36.5,
+  "shoulder_w": 73.0,
+  "shoulder_z": 89.1,
+  "nipple_w": 91.2,
+  "hand_zmin": -0.4,
+  "arm_len": 89.5,
+  "crotch_z": 61.7,
+  "torso_len": 27.4,
+  "height_z": 123.6
+ },
+ "aris": {
+  "shoulder_half": 39.8,
+  "shoulder_w": 79.6,
+  "shoulder_z": 95.7,
+  "nipple_w": 96.8,
+  "hand_zmin": -0.5,
+  "arm_len": 96.2,
+  "crotch_z": 63.9,
+  "torso_len": 31.9,
+  "height_z": 132.6
+ },
+ "diff_cm": {
+  "shoulder_w": 6.6,
+  "nipple_w": 5.6,
+  "arm_len": 6.7,
+  "torso_len": 4.4,
+  "height_z": 9.0
+ },
+ "user_table": {
+  "shoulder_h": 10.0,
+  "clavicle_w": 2.0,
+  "nipple_w": 2.0,
+  "arm": 3.0,
+  "torso": 3.0
+ }
+}

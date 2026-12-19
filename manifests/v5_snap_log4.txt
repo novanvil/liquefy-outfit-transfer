@@ -1,0 +1,8 @@
+open w3_v5_warped.blend
+body True
+[缺] 01S_Skirt_Hi
+[缺] 01N_Panty_Hi
+[缺] 01F_NeckBelt_Low
+[snap] 01R_Shose_Hina_Hi {'d50': 6.0, 'd95': 10.0, 'touching': 0.0, 'over30': 0.0, 'moved': 4513, 'total': 11926}
+[snap] 00K_Glove_Hi {'d50': 0.8, 'd95': 2.5, 'touching': 60.9, 'over30': 0.0, 'moved': 4767, 'total': 8494}
+[saved] <LBT_DATA>\w3_v5_hiprecision.blend

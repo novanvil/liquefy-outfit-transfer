@@ -1,0 +1,434 @@
+{
+ "black": [
+  "00P_Bunny_Collar_Low.002",
+  "00Q_Bunny_Collar_Low.003",
+  "00R_Bunny_NeckRibbon1_Low.002",
+  "00S_Bunny_NeckRibbon1_Low.003",
+  "00T_Bunny_NeckRibbon1_Low.002",
+  "00U_Bunny_NeckRibbon1_Low.004",
+  "00V_Bunny_NeckRibbon2_Hi.002",
+  "00W_Bunny_NeckRibbon2_Hi.003",
+  "00X_Bunny_NeckRibbon2_Hi.002",
+  "00Y_Bunny_NeckRibbon2_Hi.004",
+  "01B_Bunny_Sleeve_Low.002",
+  "01C_Bunny_Sleeve_Low.003",
+  "01D_Bunny_Sleeve_Button_Low.002",
+  "01E_Bunny_Sleeve_Button_Low.003",
+  "01F_RevBunny_Glove_Hi",
+  "01G_RevBunny_Glove_Hi.001",
+  "01H_RevBunny_Glove_Low.001",
+  "01I_RevBunny_Glove_Low.002",
+  "01J_RevBunny_Top_Hi",
+  "01K_RevBunny_Top_Hi.001",
+  "01L_RevBunny_Top_Low.002",
+  "01M_RevBunny_Top_Low.003",
+  "01N_RevBunny_Under_Hi",
+  "01O_RevBunny_Under_Hi.001",
+  "01P_RevBunny_Under_Low.002",
+  "01Q_RevBunny_Under_Low.003"
+ ],
+ "white": [
+  "017_BunnySuit_Hi",
+  "018_BunnySuit_Hi.001",
+  "019_BunnySuit_Low.001",
+  "01A_BunnySuit_Low.003",
+  "013_BunnyShose_Hi",
+  "014_BunnyShose_Hi.001",
+  "015_BunnyShose_Low.002",
+  "016_BunnyShose_Low.003",
+  "00Z_BunnyBand.002",
+  "010_BunnyBand.003",
+  "011_BunnyBand_Ear_Hi.001",
+  "012_BunnyBand_Ear_Hi.003"
+ ],
+ "rigid_excluded": [
+  "01D_バニー耳親.010",
+  "01E_バニー耳1.L.010",
+  "01F_バニー耳2.L.010",
+  "01G_バニー耳1.R.010",
+  "01H_バニー耳2.R.010"
+ ],
+ "fit": {
+  "00P_Bunny_Collar_Low.002": {
+   "v": 272,
+   "d50": 6.5,
+   "clip": 27.9,
+   "gap20": 0.0,
+   "z": [
+    1.227,
+    1.276
+   ]
+  },
+  "00Q_Bunny_Collar_Low.003": {
+   "v": 272,
+   "d50": 6.5,
+   "clip": 27.9,
+   "gap20": 0.0,
+   "z": [
+    1.227,
+    1.276
+   ]
+  },
+  "00R_Bunny_NeckRibbon1_Low.002": {
+   "v": 252,
+   "d50": 13.9,
+   "clip": 0.0,
+   "gap20": 16.3,
+   "z": [
+    1.204,
+    1.246
+   ]
+  },
+  "00S_Bunny_NeckRibbon1_Low.003": {
+   "v": 252,
+   "d50": 13.9,
+   "clip": 0.0,
+   "gap20": 16.3,
+   "z": [
+    1.204,
+    1.246
+   ]
+  },
+  "00T_Bunny_NeckRibbon1_Low.002": {
+   "v": 252,
+   "d50": 15.0,
+   "clip": 0.0,
+   "gap20": 18.7,
+   "z": [
+    1.206,
+    1.247
+   ]
+  },
+  "00U_Bunny_NeckRibbon1_Low.004": {
+   "v": 252,
+   "d50": 15.0,
+   "clip": 0.0,
+   "gap20": 18.7,
+   "z": [
+    1.206,
+    1.247
+   ]
+  },
+  "00V_Bunny_NeckRibbon2_Hi.002": {
+   "v": 140,
+   "d50": 17.8,
+   "clip": 0.0,
+   "gap20": 42.9,
+   "z": [
+    1.219,
+    1.238
+   ]
+  },
+  "00W_Bunny_NeckRibbon2_Hi.003": {
+   "v": 140,
+   "d50": 17.8,
+   "clip": 0.0,
+   "gap20": 42.9,
+   "z": [
+    1.219,
+    1.238
+   ]
+  },
+  "00X_Bunny_NeckRibbon2_Hi.002": {
+   "v": 140,
+   "d50": 19.7,
+   "clip": 0.0,
+   "gap20": 47.1,
+   "z": [
+    1.22,
+    1.239
+   ]
+  },
+  "00Y_Bunny_NeckRibbon2_Hi.004": {
+   "v": 140,
+   "d50": 19.7,
+   "clip": 0.0,
+   "gap20": 47.1,
+   "z": [
+    1.22,
+    1.239
+   ]
+  },
+  "01B_Bunny_Sleeve_Low.002": {
+   "v": 564,
+   "d50": 7.3,
+   "clip": 0.0,
+   "gap20": 13.7,
+   "z": [
+    0.938,
+    1.008
+   ]
+  },
+  "01C_Bunny_Sleeve_Low.003": {
+   "v": 564,
+   "d50": 7.3,
+   "clip": 0.0,
+   "gap20": 13.7,
+   "z": [
+    0.938,
+    1.008
+   ]
+  },
+  "01D_Bunny_Sleeve_Button_Low.002": {
+   "v": 52,
+   "d50": 15.7,
+   "clip": 0.0,
+   "gap20": 26.9,
+   "z": [
+    0.96,
+    0.975
+   ]
+  },
+  "01E_Bunny_Sleeve_Button_Low.003": {
+   "v": 52,
+   "d50": 15.7,
+   "clip": 0.0,
+   "gap20": 26.9,
+   "z": [
+    0.96,
+    0.975
+   ]
+  },
+  "01F_RevBunny_Glove_Hi": {
+   "v": 8494,
+   "d50": 0.5,
+   "clip": 9.6,
+   "gap20": 0.0,
+   "z": [
+    0.847,
+    0.947
+   ]
+  },
+  "01G_RevBunny_Glove_Hi.001": {
+   "v": 8494,
+   "d50": 0.5,
+   "clip": 9.6,
+   "gap20": 0.0,
+   "z": [
+    0.847,
+    0.947
+   ]
+  },
+  "01H_RevBunny_Glove_Low.001": {
+   "v": 2108,
+   "d50": 0.7,
+   "clip": 6.0,
+   "gap20": 0.0,
+   "z": [
+    0.847,
+    0.946
+   ]
+  },
+  "01I_RevBunny_Glove_Low.002": {
+   "v": 2108,
+   "d50": 0.7,
+   "clip": 6.0,
+   "gap20": 0.0,
+   "z": [
+    0.847,
+    0.946
+   ]
+  },
+  "01J_RevBunny_Top_Hi": {
+   "v": 4064,
+   "d50": 0.9,
+   "clip": 26.7,
+   "gap20": 6.9,
+   "z": [
+    0.958,
+    1.29
+   ]
+  },
+  "01K_RevBunny_Top_Hi.001": {
+   "v": 4064,
+   "d50": 0.9,
+   "clip": 26.7,
+   "gap20": 6.9,
+   "z": [
+    0.958,
+    1.29
+   ]
+  },
+  "01L_RevBunny_Top_Low.002": {
+   "v": 1035,
+   "d50": 1.4,
+   "clip": 19.9,
+   "gap20": 7.7,
+   "z": [
+    0.958,
+    1.29
+   ]
+  },
+  "01M_RevBunny_Top_Low.003": {
+   "v": 1035,
+   "d50": 1.4,
+   "clip": 19.9,
+   "gap20": 7.7,
+   "z": [
+    0.958,
+    1.29
+   ]
+  },
+  "01N_RevBunny_Under_Hi": {
+   "v": 7194,
+   "d50": -0.8,
+   "clip": 48.7,
+   "gap20": 0.1,
+   "z": [
+    -0.003,
+    0.961
+   ]
+  },
+  "01O_RevBunny_Under_Hi.001": {
+   "v": 7194,
+   "d50": -0.8,
+   "clip": 48.7,
+   "gap20": 0.1,
+   "z": [
+    -0.003,
+    0.961
+   ]
+  },
+  "01P_RevBunny_Under_Low.002": {
+   "v": 1804,
+   "d50": -0.2,
+   "clip": 45.0,
+   "gap20": 0.4,
+   "z": [
+    -0.003,
+    0.963
+   ]
+  },
+  "01Q_RevBunny_Under_Low.003": {
+   "v": 1804,
+   "d50": -0.2,
+   "clip": 45.0,
+   "gap20": 0.4,
+   "z": [
+    -0.003,
+    0.963
+   ]
+  },
+  "017_BunnySuit_Hi": {
+   "v": 7525,
+   "d50": 7.4,
+   "clip": 34.1,
+   "gap20": 22.6,
+   "z": [
+    0.791,
+    1.238
+   ]
+  },
+  "018_BunnySuit_Hi.001": {
+   "v": 7525,
+   "d50": 7.4,
+   "clip": 34.1,
+   "gap20": 22.6,
+   "z": [
+    0.791,
+    1.238
+   ]
+  },
+  "019_BunnySuit_Low.001": {
+   "v": 1922,
+   "d50": 7.9,
+   "clip": 33.8,
+   "gap20": 23.5,
+   "z": [
+    0.791,
+    1.237
+   ]
+  },
+  "01A_BunnySuit_Low.003": {
+   "v": 1922,
+   "d50": 7.9,
+   "clip": 33.8,
+   "gap20": 23.5,
+   "z": [
+    0.791,
+    1.237
+   ]
+  },
+  "013_BunnyShose_Hi": {
+   "v": 3666,
+   "d50": 28.7,
+   "clip": 0.2,
+   "gap20": 64.8,
+   "z": [
+    -0.062,
+    0.072
+   ]
+  },
+  "014_BunnyShose_Hi.001": {
+   "v": 3666,
+   "d50": 28.7,
+   "clip": 0.2,
+   "gap20": 64.8,
+   "z": [
+    -0.062,
+    0.072
+   ]
+  },
+  "015_BunnyShose_Low.002": {
+   "v": 930,
+   "d50": 29.1,
+   "clip": 0.2,
+   "gap20": 66.7,
+   "z": [
+    -0.062,
+    0.072
+   ]
+  },
+  "016_BunnyShose_Low.003": {
+   "v": 930,
+   "d50": 29.1,
+   "clip": 0.2,
+   "gap20": 66.7,
+   "z": [
+    -0.062,
+    0.072
+   ]
+  },
+  "00Z_BunnyBand.002": {
+   "v": 138,
+   "d50": -174.4,
+   "clip": 52.9,
+   "gap20": 47.1,
+   "z": [
+    1.376,
+    1.52
+   ]
+  },
+  "010_BunnyBand.003": {
+   "v": 138,
+   "d50": -174.4,
+   "clip": 52.9,
+   "gap20": 47.1,
+   "z": [
+    1.376,
+    1.52
+   ]
+  },
+  "011_BunnyBand_Ear_Hi.001": {
+   "v": 562,
+   "d50": -277.0,
+   "clip": 100.0,
+   "gap20": 0.0,
+   "z": [
+    1.503,
+    1.69
+   ]
+  },
+  "012_BunnyBand_Ear_Hi.003": {
+   "v": 562,
+   "d50": -277.0,
+   "clip": 100.0,
+   "gap20": 0.0,
+   "z": [
+    1.503,
+    1.69
+   ]
+  }
+ },
+ "archive": "D:\\ProgramData\\SekaiBlenderSekaiBlender 1.0\\_archive_site_ascii\\g4_bunny_full.blend"
+}

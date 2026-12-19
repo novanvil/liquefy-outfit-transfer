@@ -1,0 +1,23 @@
+{
+ "items": [
+  "01B_Jacket.007",
+  "013_Button.006",
+  "01S_Skirt_Hi.001",
+  "01N_Panty_Hi.001",
+  "00Z_Belt.004",
+  "01F_NeckBelt_Low.003",
+  "022_Coat",
+  "01R_Shose_Hina_Hi",
+  "00K_Glove_Hi"
+ ],
+ "archive": "D:\\ProgramData\\SekaiBlenderSekaiBlender 1.0\\_archive_site_ascii\\w3_v4_final.blend",
+ "warp": {
+  "00K_Glove_Hi": {
+   "n": 8494,
+   "nan": 0,
+   "p50": 72.9,
+   "p90": 74.9,
+   "max": 76.3
+  }
+ }
+}

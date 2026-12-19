@@ -1,0 +1,56 @@
+{
+ "01B_Jacket": {
+  "chuanmo": 29.1,
+  "d50": 13.2,
+  "deep": 50.5,
+  "konggu": 67.0
+ },
+ "013_Button": {
+  "chuanmo": 28.6,
+  "d50": 13.5,
+  "deep": 31.4,
+  "konggu": 71.4
+ },
+ "01S_Skirt_Hi": {
+  "chuanmo": 48.5,
+  "d50": -0.2,
+  "deep": 39.0,
+  "konggu": 44.0
+ },
+ "01N_Panty_Hi": {
+  "chuanmo": 24.9,
+  "d50": 11.2,
+  "deep": 33.1,
+  "konggu": 67.7
+ },
+ "00Z_Belt": {
+  "chuanmo": 45.2,
+  "d50": 3.0,
+  "deep": 31.8,
+  "konggu": 49.9
+ },
+ "01F_NeckBelt_Low": {
+  "chuanmo": 27.1,
+  "d50": 5.9,
+  "deep": 6.9,
+  "konggu": 59.6
+ },
+ "022_Coat": {
+  "chuanmo": 0.7,
+  "d50": 71.1,
+  "deep": 2.7,
+  "konggu": 98.1
+ },
+ "01R_Shose_Hina_Hi": {
+  "chuanmo": 17.2,
+  "d50": 5.6,
+  "deep": 14.6,
+  "konggu": 68.2
+ },
+ "00K_Glove_Hi": {
+  "chuanmo": 0.0,
+  "d50": 62.8,
+  "deep": -28.8,
+  "konggu": 100.0
+ }
+}
