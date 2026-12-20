@@ -29,6 +29,26 @@ aris.blend (B 体型素体) ◀── 服装落位 + σ 验收（flip / cond / m
 乳头锚）。前身解算器 `src/kot_simfit.py`（跨边一致性 + 初始距离偏置 + 势垒 +
 rim 曲线）。PMX 侧部件替换 `src/pmx_part_replace.py`。
 
+## tailor：部位 × 贴身度 × 软硬 适配器
+
+`src/tailor/` 是一条独立流水线。整套服装焊成一个系统，用局部-全局 ARAP 一次解完：
+
+- 每个顶点按三个维度决定怎么跟：
+  - **部位**：服装自身的蒙皮权重决定它在身体哪个部位。
+  - **贴身度**：源上的净距 h 对部位阈值。贴身的跟新素体表面走，宽松的跟骨骼走。
+  - **软硬**：材质规则决定刚度与可缩放范围，刚性件只做相似变换。
+- 件与件之间：小件挂大件，外层随内层，外层不得压进内层。
+- 碰撞：对新素体做顶点 + 面级碰撞。
+- 写回后重指目标骨架，不重算权重；目标骨架缺的服装物理骨按对应场补上。
+
+```bash
+LBT_DATA=<数据目录> python src/tailor/run_blender.py --job manifests/tailor_job_hina_to_aris.json \
+  --apply --rebind --out <输出>.blend --report <输出>.json --render-dir <渲染目录>
+```
+
+设计与机制：`docs/tailor.md`。Hina → Aris 实测：`docs/reports/tailor_Hina到Aris_报告.md`。
+单测：`python -m pytest -q tests`（纯 numpy，不需要 Blender）。
+
 ## 环境变量
 
 脚本不再硬编码任何本机路径，全部通过环境变量解析：
@@ -62,6 +82,8 @@ $env:LBT_MODELS = "G:/models"
 | 路径 | 内容 |
 |---|---|
 | `src/` | 核心解算器（`kot_liquefy` / `kot_simfit` / `pmx_part_replace`）|
+| `src/tailor/` | 部位×贴身度×软硬 适配器（纯 numpy 核 + Blender 适配层，见 `docs/tailor.md`）|
+| `tests/` | tailor 合成几何单测（pytest）|
 | `scripts/pipeline/` | 阶段主线：P1-P5 场构建→精修→终验、B1-B45 批次迁移、W1 姿势、W3 四害精修、集合管理 |
 | `scripts/verify/` | 判据验收：gap 对账 / 量尺 / 骨映射检查 / 贴图审计 / 渲染 |
 | `scripts/maint/` | 维护：视图清理 / 骨架恢复 / 贴图修复 |

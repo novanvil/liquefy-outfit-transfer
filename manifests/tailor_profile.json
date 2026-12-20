@@ -1,0 +1,174 @@
+{
+ "_用途": "tailor 参数表（部位×贴身度阈值 mm / 材质软硬规则 / 求解器权重）。删掉的键回落 src/tailor/profile.py 默认值",
+ "version": 1,
+ "regions": {
+  "default": {
+   "tight_mm": 4.0,
+   "loose_mm": 25.0,
+   "clear_mm": 0.5
+  },
+  "finger": {
+   "tight_mm": 1.5,
+   "loose_mm": 6.0,
+   "clear_mm": 0.2
+  },
+  "hand": {
+   "tight_mm": 2.0,
+   "loose_mm": 10.0,
+   "clear_mm": 0.3
+  },
+  "forearm": {
+   "tight_mm": 3.0,
+   "loose_mm": 18.0,
+   "clear_mm": 0.4
+  },
+  "upper_arm": {
+   "tight_mm": 3.0,
+   "loose_mm": 18.0,
+   "clear_mm": 0.4
+  },
+  "shoulder": {
+   "tight_mm": 4.0,
+   "loose_mm": 25.0
+  },
+  "breast": {
+   "tight_mm": 4.0,
+   "loose_mm": 25.0
+  },
+  "chest": {
+   "tight_mm": 4.0,
+   "loose_mm": 25.0
+  },
+  "abdomen": {
+   "tight_mm": 4.0,
+   "loose_mm": 30.0
+  },
+  "hip": {
+   "tight_mm": 4.0,
+   "loose_mm": 30.0
+  },
+  "thigh": {
+   "tight_mm": 3.0,
+   "loose_mm": 20.0,
+   "clear_mm": 0.4
+  },
+  "calf": {
+   "tight_mm": 3.0,
+   "loose_mm": 20.0,
+   "clear_mm": 0.4
+  },
+  "foot": {
+   "tight_mm": 3.0,
+   "loose_mm": 15.0,
+   "clear_mm": 0.4
+  },
+  "toe": {
+   "tight_mm": 2.5,
+   "loose_mm": 12.0,
+   "clear_mm": 0.3
+  },
+  "neck": {
+   "tight_mm": 3.0,
+   "loose_mm": 15.0,
+   "clear_mm": 0.4
+  },
+  "head": {
+   "tight_mm": 3.0,
+   "loose_mm": 20.0
+  }
+ },
+ "materials": {
+  "rules": [
+   [
+    "metal|金属|金具|button|ボタン|buckle|バックル|glasses|眼鏡|メガネ|lens|レンズ|halo|ヘイロー|horn|claw|jewel|宝石|gem|badge|バッジ|bell|鈴|(^|[_\\s.])ring([_\\s.]|$)|_ball|armor|アーマー|装甲",
+    "rigid"
+   ],
+   [
+    "shoe|shose|靴|boot|ブーツ|sole|ソール|belt|ベルト|collar|カラー|首輪|neck_?belt|neck_?band|choker|チョーカー|leather|革|armband|腕章|strap|ストラップ|chain|チェーン|harness|garter|ガーター|acc_|accessor|アクセ|装飾",
+    "semi"
+   ]
+  ],
+  "classes": {
+   "soft": {
+    "stiffness": 1.0,
+    "scale_min": 0.9,
+    "scale_max": 1.15
+   },
+   "semi": {
+    "stiffness": 8.0,
+    "scale_min": 0.97,
+    "scale_max": 1.04
+   },
+   "rigid": {
+    "stiffness": 40.0,
+    "scale_min": 0.99,
+    "scale_max": 1.01
+   }
+  },
+  "small_closed_rigid_mm": 25.0,
+  "rigid_island_max_mm": 60.0,
+  "rigid_scale": "body"
+ },
+ "fit": {
+  "w_tight": 10.0,
+  "w_loose": 0.02,
+  "alpha_smooth_mm": 10.0,
+  "iterations": 14,
+  "collision_start": 1,
+  "collision_weight": 60.0,
+  "rigid_weight": 200.0,
+  "attach_mm": 3.0,
+  "attach_weight": 25.0,
+  "face_collision": true,
+  "face_collision_search_mm": 6.0,
+  "face_collision_max_mm": 3.0,
+  "coarse_cloth_mm": 5.0,
+  "layer_mm": 6.0,
+  "layer_weight": 8.0,
+  "layer_fit_scale": 0.2,
+  "stack_mm": 15.0,
+  "stack_clear_mm": 0.4,
+  "target_smooth_mm": 5.0,
+  "rig_smooth_mm": 10.0,
+  "rig_correct_mm": 30.0,
+  "rig_correct_trust": 0.5,
+  "attach_small_mm": 80.0,
+  "attach_small_area": 0.02,
+  "fix_source_penetration": false,
+  "source_pen_tol_mm": 0.5,
+  "pcg_tol": 1e-07,
+  "pcg_maxiter": 3000
+ },
+ "correspondence": {
+  "iterations": 4,
+  "smooth_rounds": 10,
+  "smooth_lambda": 0.5,
+  "region_threshold": 0.1,
+  "region_rings": 1,
+  "top_regions": 2,
+  "min_region_weight": 0.15,
+  "register_iterations": 10,
+  "register_w0": 0.3,
+  "register_w1": 30.0,
+  "register_scale_range": [
+   0.8,
+   1.25
+  ],
+  "register_tangential": 0.15,
+  "register_max_mm": 40.0,
+  "register_normal_dot": 0.2
+ },
+ "body": {
+  "exclude_materials": "internal|内蔵|organ",
+  "exclude_bones": "内蔵",
+  "keys": "author",
+  "inside_max_mm": 60.0,
+  "envelope_max_mm": 15.0,
+  "crevice_mm": 2.5,
+  "crevice_cap_rings": 1,
+  "fill_holes_max_mm": 100.0,
+  "envelope_rounds": 300
+ },
+ "weld_mm": 0.01,
+ "objects": {}
+}
